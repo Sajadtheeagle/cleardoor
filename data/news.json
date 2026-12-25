@@ -1,6 +1,6 @@
 {
-  "ts": 1798156264389,
-  "fetched": "2026-12-24T23:51:04.389Z",
+  "ts": 1798170278634,
+  "fetched": "2026-12-25T03:44:38.634Z",
   "sources": [
     {
       "id": "cmt",
@@ -89,9 +89,9 @@
   ],
   "items": [
     {
-      "title": "Are banks running out of cash? Bank of Canada says cash withdrawals ‘over and above regular holiday demand’",
+      "title": "Here’s what Canada’s big banks say after reports of banks running low on cash",
       "link": "https://www.bnnbloomberg.ca/investing/personal-finance/2026/12/24/are-banks-running-out-of-cash-bank-of-canada-says-cash-withdrawals-over-and-above-regular-holiday-demand/",
-      "pubDate": "Thu, 24 Dec 2026 23:46:31 -0400",
+      "pubDate": "Fri, 25 Dec 2026 00:49:03 -0400",
       "description": "The Bank of Canada says demand for bank notes from financial institutions is “over and above regular holiday demand” — and some Canadians say they’re having trouble withdrawing cash ahead of Christmas.",
       "content": "<media:description type=\"plain\"><![CDATA[A cyclist rides past the Bank of Canada in Ottawa, Wednesday, Oct. 28, 2026. THE CANADIAN PRESS/Adrian Wyld]]></media:description><media:credit role=\"author\" scheme=\"urn:ebu\">Adrian Wyld</media:credit>",
       "thumbnail": "https://www.bnnbloomberg.ca/resizer/v2/BU3U2WWRPYUZEDPGPPPJJLGXPU.jpg?auth=37b1c57a433751bde72f5065fbccacfa3899ec88cbee45297e7a47c11ff7f2ac&amp;smart=true&amp;width=1400&amp;height=877",
@@ -555,18 +555,6 @@
       "_src": "storeys"
     },
     {
-      "title": "Scotiabank says Canada's economic growth could double next year, but interest rates will rise",
-      "link": "https://news.google.com/articles/CBMigAFBVV95cUxPb2VDY1QxTTVrTkVYcnRFdC05Ni1Tb2FMSVpfQU40UEtpZno5QUg3dnk0ZUVSUW1rOWxFSXBjQjJPam0tTG54bDE0WFZveDJ6cnN3LVVtVEY4UGd5TWdicE9XX25wcFZmcWdHNVk0QjBtYTJYdEVOdTk5U2hPN2pSNg?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 14:40:50 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnboc",
-      "_publisher": "Financial Post",
-      "_pubUrl": "https://financialpost.com",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
       "title": "BIV Forty Under 40 Awards: Cal Babych",
       "link": "https://www.timescolonist.com/real-estate/biv-forty-under-40-awards-cal-babych-13149632",
       "pubDate": "Mon, 21 Dec 2026 14:00:00 GMT",
@@ -739,18 +727,6 @@
       "_src": "storeys"
     },
     {
-      "title": "Housing starts rise in November, but trend stays flat",
-      "link": "https://news.google.com/articles/CBMiugFBVV95cUxPS20zOVkzLW9pQ3VmVWk4RDFtX2VjY1N5bHpfVHBhQkVGTlFFTDdhMU9SZDBMaXFxcEpRSVNlNDdUSkZ3SGFuQmFid1JvTmd5ODdZelB6SXRfeVlLdDRCOXgxeWZITkFtYnVLRTFxQzNHYWtoXzlNT1NSYldUSURTc0NhWjhQY0FvTzlucWVsNEt5ZjFsZW55VWN6aWgzblFEOU1SZHItX25tNnlTdmVsbDNBNXcyU284VkE?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 15:48:08 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnmort",
-      "_publisher": "mpamag.com",
-      "_pubUrl": "https://www.mpamag.com",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
       "title": "Canada Housing Market | 2027 Home Prices",
       "link": "https://news.google.com/articles/CBMic0FVX3lxTE1MSEdyeGhUTjg4SElRbU9sQVJzSW1rSlZUWEFnZkJlMU9Sa29tN3Z4U1g0eWstTzFzdWluN1IyenB5TEdJRFVNSm15Z3R1Qmh0eHczSlZuREdPUzN5NWowSGt3Y2o2OGE4UWc0UjRJWHVtb3M?oc=5",
       "pubDate": "Wed, 16 Dec 2026 08:00:00 GMT",
@@ -760,6 +736,18 @@
       "_src": "gnhprice",
       "_publisher": "nesto.ca",
       "_pubUrl": "https://www.nesto.ca",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Canada’s housing market sees ‘broad retreat’ in November: RBC report",
+      "link": "https://news.google.com/articles/CBMivgFBVV95cUxNMTdLRWFScWhncjBHRWJYVm9RRWtlY2FtSjhkbGVlX2hqVTB1bE9jaXhERTVfdGduNWJmdTR4RmVGMllkYXd3RHk1cFZteDRWYU4yZTRQc1lGSGJXakc0V3FIenFFdGprTDF2dXlzVWotR254d1E2ZzJ4R1d2TG9YdzF2cllCZXhvaExldXV6RWdpbC1sYVhVUF92d0FqMzFzZE1rSlRPMWZYMjBQMExGREVmQmR0OWxCN2xKQlBR?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnontre",
+      "_publisher": "CTV News",
+      "_pubUrl": "https://www.ctvnews.ca",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -801,7 +789,7 @@
       "thumbnail": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/3280c6647f787195fe5c64a91daddaafc95d8b3a9911151e2d3e34d0a8b44991.jpg;w=960",
       "_src": "timescolonist",
       "_ogDesc": "The Canadian Real Estate Association says home sales declined 8.3 per cent in November on a year-over-year basis as the Bank of Canada&#39;s rate hiking cycle dampened buyer demand.",
-      "body": "<p>The Canadian Real Estate Association says home sales declined 8.3 per cent in November on a year-over-year basis as the Bank of Canada&#39;s rate hiking cycle dampened buyer demand.</p>\n<p>The organization said a total of 31,055 residential properties changed hands across the country last month.</p>\n<p>On a seasonally adjusted basis, activity fell 4.4 per cent compared with October of this year.</p>\n<p>Shaun Cathcart, CREA&#39;s senior economist, said renewed softness in both sales and pricing was unsurprising given the central bank&#39;s first of two straight quarter-point increases to its key policy rate in late October.</p>\n<p>&ldquo;If there&rsquo;s a silver lining, it&rsquo;s that this round of rate hikes is widely expected to be both moderate and brief, unlike the last tightening cycle,&quot; he said in a news release.</p>\n<p>&quot;From the standpoint of weary buyers, the expectation that the (central) bank will get this round over with quickly should be welcome, and will hopefully bring down the level of uncertainty in advance of next year&rsquo;s spring market, in contrast to the last two years.&quot;</p>\n<p>The central bank&rsquo;s policy rate stands at 2.75 per cent after this month&#39;s quarter-point hike, which mirrored an increase at the end of October.</p>\n<p>The policy rate now sits at the midpoint of a so-called neutral range where officials see it as neither fuelling nor restricting economic growth. Many economists expect the Bank of Canada to hit pause in the new year as officials wait to see whether inflationary pressures materialize.</p>\n<p>The national average sale price of a home sold in November was $662,124, down 2.8 per cent on a year-over-year basis.</p>\n<p>CREA&#39;s home price index, which aims to represent the sale of typical homes, declined 0.5 per cent between October and November. The index was down 2.9 per cent on a year-over-year basis.</p>\n<p>While interest rates play a role in affordability, particularly for first-time buyers, other indicators give reason to believe buyer demand can keep up with current supply levels in what has been a balanced market, said Kyle Frank, a Toronto-based real estate agent for Heaps Estrin Real Estate Team.</p>\n<p>Frank pointed to positive news on the inflation front. Statistics Canada said Monday that inflation fell to 2.4 per cent last month, down from 3.1 per cent in October and slightly lower than economists were expecting.</p>\n<p>&quot;Overall, when there&#39;s positive news about the economy, then we&#39;re hopeful that buyer sentiment changes along with that,&quot; Frank said in an interview, adding there&#39;s reason to believe activity could improve into 2027.</p>\n<p>&quot;I think, particularly if they become more confident about the economy and their finances, and because we&#39;ve kind of been in this market for a while, there&#39;s opportunity for buyers and for sellers.&quot;</p>\n<p>CREA said new listings in November fell 1.3 per cent month-over-month.</p>\n<p>There were around 180,000 properties listed for sale across Canada at the end of November, up 3.7 per cent from a year earlier and in line with the long-term average for that time of year.</p>\n<p>BMO senior economist Robert Kavcic was more pessimistic about a potential uptick in sales activity.</p>\n<p>&quot;Canada&#39;s housing market hasn&#39;t found any momentum heading into the end of 2026, with two Bank of Canada rate hikes stomping out any optimism,&quot; he said in a note.</p>\n<p>&quot;We continue to believe that, even as some regional pockets find stability, the broader national market remains in a prolonged period of stagnation for sales volumes and, especially, prices.&quot;</p>\n<p>This report by The Canadian Press was first published Dec. 15, 2026.</p>\n<p>Sammy Hudes, The Canadian Press</p>\n<ul><li><a href=\"/submissions/typo?p=JT6P41FMeWB164c_uzzsiw2DY_PSn2eN5E-AWu6m9lI5YqXFH0oHo0REXXd2cJ9PU-lRdO7p_XZRqC_XkDQWkJ00x5QRATE2qFI-XYyj1tBBKU90Yw3LV6YauPqWLiVaQAJFO7GGbHjjVhX8q-cfdae1-YydrYextEkyFgMYjXjawXo5tVnGDk05yvIWSsI3K7XUUVQS1-zgh_KNLRUeRePiKfqlmZJmovD2BL6hX9VpXnk2bz2XBayk7bN4ZijVN4m32fxfzb1EtvoMO11VrDQizoknixBBtz92-2aQI44IMcuor7na6gvbHgkbn3TVcNUCuuF1zpQuRGNkucuzfHl38fqE33fsC8XPydJLUNcucfdpu0WYqDMtsazs_IgovPobUkLJBf2tUOZokjdFspoqAO3hU_xzmrGTi_9pCZ01\" rel=\"nofollow\">See a typo/mistake?</a></li> <li><a href=\"/submissions/newstip\">Have a story/tip?</a></li></ul>\n<ul><li> 0 Shares </li> <li> <a href=\"mailto:?subject=Shared%20from%20Times%20Colonist%3A%20November%20home%20sales%20down%20eight%20per%20cent%2C%20prices%20fall%20amid%20interest%20rate%20hikes%3A%20CREA&amp;body=https%3A%2F%2Fwww.timescolonist.com%2Fnational-business%2Fnovember-home-sales-down-eight-per-cent-prices-fall-amid-interest-rate-hikes-crea-13131799%3Futm_source%3DEmail_Share%26utm_medium%3DEmail_Share%26utm_campaign%3DEmail_Share%0D%0A%0D%0AAlso%3A%20be%20sure%20to%20check%20out%20all%20of%20today%27s%20latest%20news%20at%20https%3A%2F%2Fwww.timescolonist.com%0D%0A%0D%0ALike%20getting%20your%20news%20by%20email%3F%20Sign%20up%20for%20our%20newsletter%20at%20https%3A%2F%2Fwww.timescolonist.com%2Fdaily\" target=\"_blank\" class=\"sc-item sc-item-em noparams clearfix ga ga-ext\" data-ga-category=\"Share\" data-ga-action=\"Email\" data-ga-label=\"National Business\"> <i class=\"ic ic-email-o ib\" aria-hidden=\"true\"></i> Share by Email </a> </li> <li> <a href=\"https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fnovember-home-sales-down-eight-per-cent-prices-fall-amid-interest-rate-hikes-crea-13131799\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-fb noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"facebook\"> <i class=\"ic ic-facebook-w ib\" aria-hidden=\"true\"></i> Share on Facebook </a> </li> <li> <a href=\"https://x.com/share?text=November+home+sales+down+eight+per+cent%2c+prices+fall+amid+interest+rate+hikes%3a+CREA&amp;url=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fnovember-home-sales-down-eight-per-cent-prices-fall-amid-interest-rate-hikes-crea-13131799&amp;via=timescolonist\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-x noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"twitter\"> <i class=\"ic ic-x-w ib\" aria-hidden=\"true\"></i> Share on X </a> </li> <li> <a href=\"https://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fnovember-home-sales-down-eight-per-cent-prices-fall-amid-interest-rate-hikes-crea-13131799\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-li noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"linkedin\"> <i class=\"ic ic-linkedin-w ib\" aria-hidden=\"true\"></i> Share on LinkedIn </a> </li> <li> <i class=\"ic ic-print-w ib\" aria-hidden=\"true\"></i> Print </li> <li> <a href=\"sms:?body=November%20home%20sales%20down%20eight%20per%20cent%2C%20prices%20fall%20amid%20interest%20rate%20hikes%3A%20CREA%20https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fnovember-home-sales-down-eight-per-cent-prices-fall-amid-interest-rate-hikes-crea-13131799\" class=\"sc-item sc-item-sms noparams clearfix ga ga-ext hidden-md\" data-ga-category=\"Share\" data-ga-action=\"Text\" data-ga-label=\"National Business\"> <i class=\"text-hide ic ic-sms-w ib\">Share via Text Message</i> </a> </li></ul>\n<h2>More National Business</h2>\n<h2>Featured Flyer</h2>\n<h2>Featured Local Savings</h2>"
+      "body": "<p>The Canadian Real Estate Association says home sales declined 8.3 per cent in November on a year-over-year basis as the Bank of Canada&#39;s rate hiking cycle dampened buyer demand.</p>\n<p>The organization said a total of 31,055 residential properties changed hands across the country last month.</p>\n<p>On a seasonally adjusted basis, activity fell 4.4 per cent compared with October of this year.</p>\n<p>Shaun Cathcart, CREA&#39;s senior economist, said renewed softness in both sales and pricing was unsurprising given the central bank&#39;s first of two straight quarter-point increases to its key policy rate in late October.</p>\n<p>&ldquo;If there&rsquo;s a silver lining, it&rsquo;s that this round of rate hikes is widely expected to be both moderate and brief, unlike the last tightening cycle,&quot; he said in a news release.</p>\n<p>&quot;From the standpoint of weary buyers, the expectation that the (central) bank will get this round over with quickly should be welcome, and will hopefully bring down the level of uncertainty in advance of next year&rsquo;s spring market, in contrast to the last two years.&quot;</p>\n<p>The central bank&rsquo;s policy rate stands at 2.75 per cent after this month&#39;s quarter-point hike, which mirrored an increase at the end of October.</p>\n<p>The policy rate now sits at the midpoint of a so-called neutral range where officials see it as neither fuelling nor restricting economic growth. Many economists expect the Bank of Canada to hit pause in the new year as officials wait to see whether inflationary pressures materialize.</p>\n<p>The national average sale price of a home sold in November was $662,124, down 2.8 per cent on a year-over-year basis.</p>\n<p>CREA&#39;s home price index, which aims to represent the sale of typical homes, declined 0.5 per cent between October and November. The index was down 2.9 per cent on a year-over-year basis.</p>\n<p>While interest rates play a role in affordability, particularly for first-time buyers, other indicators give reason to believe buyer demand can keep up with current supply levels in what has been a balanced market, said Kyle Frank, a Toronto-based real estate agent for Heaps Estrin Real Estate Team.</p>\n<p>Frank pointed to positive news on the inflation front. Statistics Canada said Monday that inflation fell to 2.4 per cent last month, down from 3.1 per cent in October and slightly lower than economists were expecting.</p>\n<p>&quot;Overall, when there&#39;s positive news about the economy, then we&#39;re hopeful that buyer sentiment changes along with that,&quot; Frank said in an interview, adding there&#39;s reason to believe activity could improve into 2027.</p>\n<p>&quot;I think, particularly if they become more confident about the economy and their finances, and because we&#39;ve kind of been in this market for a while, there&#39;s opportunity for buyers and for sellers.&quot;</p>\n<p>CREA said new listings in November fell 1.3 per cent month-over-month.</p>\n<p>There were around 180,000 properties listed for sale across Canada at the end of November, up 3.7 per cent from a year earlier and in line with the long-term average for that time of year.</p>\n<p>BMO senior economist Robert Kavcic was more pessimistic about a potential uptick in sales activity.</p>\n<p>&quot;Canada&#39;s housing market hasn&#39;t found any momentum heading into the end of 2026, with two Bank of Canada rate hikes stomping out any optimism,&quot; he said in a note.</p>\n<p>&quot;We continue to believe that, even as some regional pockets find stability, the broader national market remains in a prolonged period of stagnation for sales volumes and, especially, prices.&quot;</p>\n<p>This report by The Canadian Press was first published Dec. 15, 2026.</p>\n<p>Sammy Hudes, The Canadian Press</p>\n<ul><li><a href=\"/submissions/typo?p=_LGrIwczlKf5MXo_9BaLwW4CXn_-U-ngCEnAEb92PRfCr7CL6tI4Ch4Do-tklXa1_wyfb_L2cIauhM14Thyas-Snt7wHtZUVh_0MQxNh_fXK_AAK_V9UzB3-cKaJ9ZqxO0drDt1ULwZNfbmZXZCewGr1_V_Gx-LUbx8xSCZ_uDOF8nrWfCOEEpKAyBAg-DXHxph1-zWfycJz914jkGpEs0-EyfH2jypC9NUS9PUIREQ-Ou1YSzUXz_RbrRN62flWs57m57G2Kdm2HFx3lWiyFYI5VU-TFyS2aOYSmCrnak6GF0egSV36pS3tjfFWyUecD1FWaEIB0MZ8ug4D6GUnqDzWVvPxfF75Q4LKkQcT4oQQB27IOkOeACxTEJ68Kx65ccrwLzYnGW-hGM8pQ2a_4JZttOtIL0Pku1CXKGPKQ701\" rel=\"nofollow\">See a typo/mistake?</a></li> <li><a href=\"/submissions/newstip\">Have a story/tip?</a></li></ul>\n<ul><li> 0 Shares </li> <li> <a href=\"mailto:?subject=Shared%20from%20Times%20Colonist%3A%20November%20home%20sales%20down%20eight%20per%20cent%2C%20prices%20fall%20amid%20interest%20rate%20hikes%3A%20CREA&amp;body=https%3A%2F%2Fwww.timescolonist.com%2Fnational-business%2Fnovember-home-sales-down-eight-per-cent-prices-fall-amid-interest-rate-hikes-crea-13131799%3Futm_source%3DEmail_Share%26utm_medium%3DEmail_Share%26utm_campaign%3DEmail_Share%0D%0A%0D%0AAlso%3A%20be%20sure%20to%20check%20out%20all%20of%20today%27s%20latest%20news%20at%20https%3A%2F%2Fwww.timescolonist.com%0D%0A%0D%0ALike%20getting%20your%20news%20by%20email%3F%20Sign%20up%20for%20our%20newsletter%20at%20https%3A%2F%2Fwww.timescolonist.com%2Fdaily\" target=\"_blank\" class=\"sc-item sc-item-em noparams clearfix ga ga-ext\" data-ga-category=\"Share\" data-ga-action=\"Email\" data-ga-label=\"National Business\"> <i class=\"ic ic-email-o ib\" aria-hidden=\"true\"></i> Share by Email </a> </li> <li> <a href=\"https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fnovember-home-sales-down-eight-per-cent-prices-fall-amid-interest-rate-hikes-crea-13131799\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-fb noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"facebook\"> <i class=\"ic ic-facebook-w ib\" aria-hidden=\"true\"></i> Share on Facebook </a> </li> <li> <a href=\"https://x.com/share?text=November+home+sales+down+eight+per+cent%2c+prices+fall+amid+interest+rate+hikes%3a+CREA&amp;url=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fnovember-home-sales-down-eight-per-cent-prices-fall-amid-interest-rate-hikes-crea-13131799&amp;via=timescolonist\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-x noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"twitter\"> <i class=\"ic ic-x-w ib\" aria-hidden=\"true\"></i> Share on X </a> </li> <li> <a href=\"https://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fnovember-home-sales-down-eight-per-cent-prices-fall-amid-interest-rate-hikes-crea-13131799\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-li noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"linkedin\"> <i class=\"ic ic-linkedin-w ib\" aria-hidden=\"true\"></i> Share on LinkedIn </a> </li> <li> <i class=\"ic ic-print-w ib\" aria-hidden=\"true\"></i> Print </li> <li> <a href=\"sms:?body=November%20home%20sales%20down%20eight%20per%20cent%2C%20prices%20fall%20amid%20interest%20rate%20hikes%3A%20CREA%20https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fnovember-home-sales-down-eight-per-cent-prices-fall-amid-interest-rate-hikes-crea-13131799\" class=\"sc-item sc-item-sms noparams clearfix ga ga-ext hidden-md\" data-ga-category=\"Share\" data-ga-action=\"Text\" data-ga-label=\"National Business\"> <i class=\"text-hide ic ic-sms-w ib\">Share via Text Message</i> </a> </li></ul>\n<h2>More National Business</h2>\n<h2>Featured Flyer</h2>\n<h2>Featured Local Savings</h2>"
     },
     {
       "title": "4 Years Into Vancouver’s Broadway Plan, Only 1 Rental Project Has Been Completed",
@@ -833,7 +821,7 @@
       "thumbnail": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/b06bbb50b4f1e916eaed6ba312ad52486688d72b347a13ef3a4c45fdc125d5a6.jpg;w=960",
       "_src": "timescolonist",
       "_ogDesc": "OTTAWA — Canada Mortgage and Housing Corp. says the annual pace of housing starts in November rose six per cent compared with October.",
-      "body": "<p>OTTAWA &mdash; Canada Mortgage and Housing Corp. says the annual pace of housing starts in November rose six per cent compared with October.</p>\n<p>The national housing agency says the seasonally adjusted annual rate of housing starts rose to 258,438 units for November compared with 243,442 in October.</p>\n<p>The result came as actual monthly housing starts in communities with a population of 10,000 rose one per cent year-over-year to 22,785 units in November compared with 22,616 in November 2025.</p>\n<p>The year-to-date total of actual housing starts in centres with a population of 10,000 or more was 214,808 for the January-to-November period, down three per cent from 220,455 for the same stretch in 2025.</p>\n<p>The annual rate of rural starts was estimated at 13,487 units for November.</p>\n<p>The six-month moving average of the seasonally adjusted annual rate of total housing starts for all areas in Canada was 246,550 in November compared with 245,890 in October.</p>\n<p>This report by The Canadian Press was first published Dec. 15, 2026.</p>\n<ul><li><a href=\"/submissions/typo?p=nek9QhNFDqPyF031uSu3IUpQX8IJqG06E7EIoNEkqmQiV3Sxu5R9p2wUn4hlMhK6FferR7prTZ4pzu0EK6BkPTCMQl3G1reC3W08z343D_1qX8zZXoh0J0GquSS096xaaskB89GEEShrEtHjI4bf9MHzgckz9t4JIJ21Sbi0V3IVNxCav2P6Awkf-Dd4Sp8ACZld1H6enl1ZU1vSS5dnkzOmPpAQCAcIOg6Dvlk1hizVD5_cS4HgAy6TcT7Vvph9ylUsiMsyequsHvkCLIrPRUVd3UfQCSR0q1aQCOmsqd92B_5TKYIMWFAf1RCWpEJqVsRfvohD-GvRsKgD4ixrGddiD9SkNF2o0ud5fQ_QhQA91yZ2srmkkR4js0_RcZKrmciR-GVTT-KCezU5CCDl2JDezrdlIfBzO8ckwAyCN2g1\" rel=\"nofollow\">See a typo/mistake?</a></li> <li><a href=\"/submissions/newstip\">Have a story/tip?</a></li></ul>\n<ul><li> 0 Shares </li> <li> <a href=\"mailto:?subject=Shared%20from%20Times%20Colonist%3A%20CMHC%20reports%20annual%20pace%20of%20housing%20starts%20in%20November%20up%20six%20per%20cent%20from%20October&amp;body=https%3A%2F%2Fwww.timescolonist.com%2Fnational-business%2Fcmhc-reports-annual-pace-of-housing-starts-in-november-up-six-per-cent-from-october-13132175%3Futm_source%3DEmail_Share%26utm_medium%3DEmail_Share%26utm_campaign%3DEmail_Share%0D%0A%0D%0AAlso%3A%20be%20sure%20to%20check%20out%20all%20of%20today%27s%20latest%20news%20at%20https%3A%2F%2Fwww.timescolonist.com%0D%0A%0D%0ALike%20getting%20your%20news%20by%20email%3F%20Sign%20up%20for%20our%20newsletter%20at%20https%3A%2F%2Fwww.timescolonist.com%2Fdaily\" target=\"_blank\" class=\"sc-item sc-item-em noparams clearfix ga ga-ext\" data-ga-category=\"Share\" data-ga-action=\"Email\" data-ga-label=\"National Business\"> <i class=\"ic ic-email-o ib\" aria-hidden=\"true\"></i> Share by Email </a> </li> <li> <a href=\"https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcmhc-reports-annual-pace-of-housing-starts-in-november-up-six-per-cent-from-october-13132175\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-fb noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"facebook\"> <i class=\"ic ic-facebook-w ib\" aria-hidden=\"true\"></i> Share on Facebook </a> </li> <li> <a href=\"https://x.com/share?text=CMHC+reports+annual+pace+of+housing+starts+in+November+up+six+per+cent+from+October&amp;url=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcmhc-reports-annual-pace-of-housing-starts-in-november-up-six-per-cent-from-october-13132175&amp;via=timescolonist\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-x noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"twitter\"> <i class=\"ic ic-x-w ib\" aria-hidden=\"true\"></i> Share on X </a> </li> <li> <a href=\"https://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcmhc-reports-annual-pace-of-housing-starts-in-november-up-six-per-cent-from-october-13132175\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-li noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"linkedin\"> <i class=\"ic ic-linkedin-w ib\" aria-hidden=\"true\"></i> Share on LinkedIn </a> </li> <li> <i class=\"ic ic-print-w ib\" aria-hidden=\"true\"></i> Print </li> <li> <a href=\"sms:?body=CMHC%20reports%20annual%20pace%20of%20housing%20starts%20in%20November%20up%20six%20per%20cent%20from%20October%20https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcmhc-reports-annual-pace-of-housing-starts-in-november-up-six-per-cent-from-october-13132175\" class=\"sc-item sc-item-sms noparams clearfix ga ga-ext hidden-md\" data-ga-category=\"Share\" data-ga-action=\"Text\" data-ga-label=\"National Business\"> <i class=\"text-hide ic ic-sms-w ib\">Share via Text Message</i> </a> </li></ul>\n<h2>More National Business</h2>\n<h2>Featured Flyer</h2>\n<h2>Featured Local Savings</h2>"
+      "body": "<p>OTTAWA &mdash; Canada Mortgage and Housing Corp. says the annual pace of housing starts in November rose six per cent compared with October.</p>\n<p>The national housing agency says the seasonally adjusted annual rate of housing starts rose to 258,438 units for November compared with 243,442 in October.</p>\n<p>The result came as actual monthly housing starts in communities with a population of 10,000 rose one per cent year-over-year to 22,785 units in November compared with 22,616 in November 2025.</p>\n<p>The year-to-date total of actual housing starts in centres with a population of 10,000 or more was 214,808 for the January-to-November period, down three per cent from 220,455 for the same stretch in 2025.</p>\n<p>The annual rate of rural starts was estimated at 13,487 units for November.</p>\n<p>The six-month moving average of the seasonally adjusted annual rate of total housing starts for all areas in Canada was 246,550 in November compared with 245,890 in October.</p>\n<p>This report by The Canadian Press was first published Dec. 15, 2026.</p>\n<ul><li><a href=\"/submissions/typo?p=tDDSly5SyXo7VvWQrPIf1zg6_VoyOWYvMWbSrsD6wPpLNHzss4MiOnvQbS6cC13ikJs2fudWCQhILEj7DEiHsz-mPH2p_txhx0gPVrNJZkbkG_aDmlj78ILgKvAs1f2AlS19ntoQxXSNASu2fpF-lIO4VaW8JsDOpHu4HMdiIBgikBXHiJ13QpOzG2m9S3QXb2Sb8v57gcbW79Odenv_7Jd_RRydbmtvBJaKGNyPk59ypd08xtD9jaGm3laWxS25zAql67aJN2IKLSLSiOPghP2XM4m0_uYPe1ZzoMnHIsdpOmG4P1CWFD1VySzUqaPgg69_3_S9gfS4bvysVysL6hxNuunMCafOgMejcQEqv6pM4hDH3vUCbkcPuQJSXmetIXG8vP2nDO2FAJGuiTPP28McxJaVkQrsWBPgZniuS241\" rel=\"nofollow\">See a typo/mistake?</a></li> <li><a href=\"/submissions/newstip\">Have a story/tip?</a></li></ul>\n<ul><li> 0 Shares </li> <li> <a href=\"mailto:?subject=Shared%20from%20Times%20Colonist%3A%20CMHC%20reports%20annual%20pace%20of%20housing%20starts%20in%20November%20up%20six%20per%20cent%20from%20October&amp;body=https%3A%2F%2Fwww.timescolonist.com%2Fnational-business%2Fcmhc-reports-annual-pace-of-housing-starts-in-november-up-six-per-cent-from-october-13132175%3Futm_source%3DEmail_Share%26utm_medium%3DEmail_Share%26utm_campaign%3DEmail_Share%0D%0A%0D%0AAlso%3A%20be%20sure%20to%20check%20out%20all%20of%20today%27s%20latest%20news%20at%20https%3A%2F%2Fwww.timescolonist.com%0D%0A%0D%0ALike%20getting%20your%20news%20by%20email%3F%20Sign%20up%20for%20our%20newsletter%20at%20https%3A%2F%2Fwww.timescolonist.com%2Fdaily\" target=\"_blank\" class=\"sc-item sc-item-em noparams clearfix ga ga-ext\" data-ga-category=\"Share\" data-ga-action=\"Email\" data-ga-label=\"National Business\"> <i class=\"ic ic-email-o ib\" aria-hidden=\"true\"></i> Share by Email </a> </li> <li> <a href=\"https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcmhc-reports-annual-pace-of-housing-starts-in-november-up-six-per-cent-from-october-13132175\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-fb noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"facebook\"> <i class=\"ic ic-facebook-w ib\" aria-hidden=\"true\"></i> Share on Facebook </a> </li> <li> <a href=\"https://x.com/share?text=CMHC+reports+annual+pace+of+housing+starts+in+November+up+six+per+cent+from+October&amp;url=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcmhc-reports-annual-pace-of-housing-starts-in-november-up-six-per-cent-from-october-13132175&amp;via=timescolonist\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-x noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"twitter\"> <i class=\"ic ic-x-w ib\" aria-hidden=\"true\"></i> Share on X </a> </li> <li> <a href=\"https://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcmhc-reports-annual-pace-of-housing-starts-in-november-up-six-per-cent-from-october-13132175\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-li noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"linkedin\"> <i class=\"ic ic-linkedin-w ib\" aria-hidden=\"true\"></i> Share on LinkedIn </a> </li> <li> <i class=\"ic ic-print-w ib\" aria-hidden=\"true\"></i> Print </li> <li> <a href=\"sms:?body=CMHC%20reports%20annual%20pace%20of%20housing%20starts%20in%20November%20up%20six%20per%20cent%20from%20October%20https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcmhc-reports-annual-pace-of-housing-starts-in-november-up-six-per-cent-from-october-13132175\" class=\"sc-item sc-item-sms noparams clearfix ga ga-ext hidden-md\" data-ga-category=\"Share\" data-ga-action=\"Text\" data-ga-label=\"National Business\"> <i class=\"text-hide ic ic-sms-w ib\">Share via Text Message</i> </a> </li></ul>\n<h2>More National Business</h2>\n<h2>Featured Flyer</h2>\n<h2>Featured Local Savings</h2>"
     },
     {
       "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
@@ -881,18 +869,6 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "Ottawa housing starts up 9% so far this year: CMHC",
-      "link": "https://news.google.com/articles/CBMikAFBVV95cUxQVUMyWnhJa21hZG5tbW9pOVpkNk50UnNMWXZsVXJzd0dwQjhHVWU0RVlVY2VrMmo0cXdhTVFzR1FkeVpwS3R5blZWY0pNNzM5bmFXUlNSRG5WSWVJV0RPcG4wZFRXenV4dXgwQ1JvRExPbUlfT0lGZklDQTZKLWFXLXkzeGJHR0lCeUlFZFpoVHE?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnmort",
-      "_publisher": "CTV News",
-      "_pubUrl": "https://www.ctvnews.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
       "title": "Opinion: Will B.C.&#39;s return-to-office mandate actually deliver the benefits it promises?",
       "link": "https://www.timescolonist.com/real-estate/opinion-will-bcs-return-to-office-mandate-actually-deliver-the-benefits-it-promises-13129491",
       "pubDate": "Tue, 15 Dec 2026 02:00:00 GMT",
@@ -923,6 +899,18 @@
       "_src": "storeys"
     },
     {
+      "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say",
+      "link": "https://news.google.com/articles/CBMic0FVX3lxTE1GMUFucFJIaU5BemtlQ3l4QlhRZ0hUNG1tZHFsb1RTaEpmeUtfUG5BVkx5N25yVUdXUDluOS1pbEYxVEQ3ck9MaUJqc2MydnJYUzVlY2pjUWtUTzZpTFpkbWdTSzJvOGZaRXlDLUg0ZHluVDA?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnboc",
+      "_publisher": "CBC",
+      "_pubUrl": "https://www.cbc.ca",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
       "title": "Contractor in major Vancouver housing development charged with safety violations",
       "link": "https://www.timescolonist.com/national-business/contractor-in-major-vancouver-housing-development-charged-with-safety-violations-13123977",
       "pubDate": "Fri, 11 Dec 2026 22:23:00 GMT",
@@ -931,7 +919,7 @@
       "thumbnail": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/81f8eee694c19c3a8ae40010cc5fa565dd7aa120e8654d06d68fc3401a55df89.jpg;w=960",
       "_src": "timescolonist",
       "_ogDesc": "VANCOUVER — A construction company contracted to build the multibillion-dollar Oakridge Park project in Vancouver has been charged under the Workers Compensation Act for two accidents at the site in 2024.",
-      "body": "<p>VANCOUVER &mdash; A construction company contracted to build the multibillion-dollar Oakridge Park project in Vancouver has been charged under the Workers Compensation Act for two accidents at the site in 2024.</p>\n<p>The BC Prosecution Service says EllisDon Corp. faces 11 charges for alleged violations in incidents that happened July 30 and Oct. 2, 2024.</p>\n<p>A court filling says that in the July 30 case, EllisDon and several other parties &quot;failed to ensure an effective means of restraint was used to secure an object from falling and endangering a worker.&quot;</p>\n<p>The defendant is also accused of failing to ensure &quot;an area that could endanger workers due to falling materials was barricaded or effectively guarded to prevent entry by workers,&quot; among other charges.</p>\n<p>EllisDon did not immediately respond to a request for comment.</p>\n<p>The charges are not related to a February 2024 accident at the $6.5-billion development where a worker was killed by a load that fell from a crane.</p>\n<p>EllisDon Corp. was fined $515,000 by the workers&#39; safety agency WorkSafeBC after Yuridia Flores was killed by a 9.6-metre-long mould that fell 26 storeys as it was being lifted from one floor to the other.</p>\n<p>No details were provided for the October 2024 incident that led to three of the charges the company now faces.</p>\n<p>EllisDon is also accused of failing to &quot;ensure the activities of employers, workers and other persons at the workplace relating to occupational health and safety were co-ordinated.&quot;</p>\n<p>The prosecution service says the next court appearance in both cases is an arraignment hearing scheduled for Jan. 20.</p>\n<p>This report by The Canadian Press was first published Dec. 11, 2026.</p>\n<ul><li><a href=\"/submissions/typo?p=mPhIxBE2InYZYF0VAuJQZcwNzbq3Ho0idyXwONMOF3ySsiRhdHWo5keLeotYGgmAjziB0yroUBtIrK_IOJHaPjOuyQqAhliACWVKn24SQmZlPDvGYBnIirW8q9MiZYEuZwrtgYe9ZYDrROADUzzFOu-9lgG106Byfz0D7SGCEFDrthCyfw2hp7QLKZQxn1_LIvrvWOx7Ye9c5OkPaSvCLfXndmUNTGFeqyWJFo2kiDcxkqgVPX5xaSLRMJGpTB-G7W-vzUByZZ9Yr_25G6qZxRsXKRnRnRnnkt5r3IR67lcAueA-TCE8T7My1PFqsgcTPJDIzBCdnalcEyq8KDmWKOTw0zRrM7oOCyaH1GFGkJPbaOjfnuGVQA9hU4KwQLxMBGsCIZC0ollT0qs2TGz_3ReJegFZev1C3KDRovpgfIs1\" rel=\"nofollow\">See a typo/mistake?</a></li> <li><a href=\"/submissions/newstip\">Have a story/tip?</a></li></ul>\n<ul><li> 0 Shares </li> <li> <a href=\"mailto:?subject=Shared%20from%20Times%20Colonist%3A%20Contractor%20in%20major%20Vancouver%20housing%20development%20charged%20with%20safety%20violations&amp;body=https%3A%2F%2Fwww.timescolonist.com%2Fnational-business%2Fcontractor-in-major-vancouver-housing-development-charged-with-safety-violations-13123977%3Futm_source%3DEmail_Share%26utm_medium%3DEmail_Share%26utm_campaign%3DEmail_Share%0D%0A%0D%0AAlso%3A%20be%20sure%20to%20check%20out%20all%20of%20today%27s%20latest%20news%20at%20https%3A%2F%2Fwww.timescolonist.com%0D%0A%0D%0ALike%20getting%20your%20news%20by%20email%3F%20Sign%20up%20for%20our%20newsletter%20at%20https%3A%2F%2Fwww.timescolonist.com%2Fdaily\" target=\"_blank\" class=\"sc-item sc-item-em noparams clearfix ga ga-ext\" data-ga-category=\"Share\" data-ga-action=\"Email\" data-ga-label=\"National Business\"> <i class=\"ic ic-email-o ib\" aria-hidden=\"true\"></i> Share by Email </a> </li> <li> <a href=\"https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcontractor-in-major-vancouver-housing-development-charged-with-safety-violations-13123977\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-fb noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"facebook\"> <i class=\"ic ic-facebook-w ib\" aria-hidden=\"true\"></i> Share on Facebook </a> </li> <li> <a href=\"https://x.com/share?text=Contractor+in+major+Vancouver+housing+development+charged+with+safety+violations&amp;url=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcontractor-in-major-vancouver-housing-development-charged-with-safety-violations-13123977&amp;via=timescolonist\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-x noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"twitter\"> <i class=\"ic ic-x-w ib\" aria-hidden=\"true\"></i> Share on X </a> </li> <li> <a href=\"https://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcontractor-in-major-vancouver-housing-development-charged-with-safety-violations-13123977\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-li noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"linkedin\"> <i class=\"ic ic-linkedin-w ib\" aria-hidden=\"true\"></i> Share on LinkedIn </a> </li> <li> <i class=\"ic ic-print-w ib\" aria-hidden=\"true\"></i> Print </li> <li> <a href=\"sms:?body=Contractor%20in%20major%20Vancouver%20housing%20development%20charged%20with%20safety%20violations%20https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcontractor-in-major-vancouver-housing-development-charged-with-safety-violations-13123977\" class=\"sc-item sc-item-sms noparams clearfix ga ga-ext hidden-md\" data-ga-category=\"Share\" data-ga-action=\"Text\" data-ga-label=\"National Business\"> <i class=\"text-hide ic ic-sms-w ib\">Share via Text Message</i> </a> </li></ul>\n<h2>More National Business</h2>\n<h2>Featured Flyer</h2>\n<h2>Featured Local Savings</h2>"
+      "body": "<p>VANCOUVER &mdash; A construction company contracted to build the multibillion-dollar Oakridge Park project in Vancouver has been charged under the Workers Compensation Act for two accidents at the site in 2024.</p>\n<p>The BC Prosecution Service says EllisDon Corp. faces 11 charges for alleged violations in incidents that happened July 30 and Oct. 2, 2024.</p>\n<p>A court filling says that in the July 30 case, EllisDon and several other parties &quot;failed to ensure an effective means of restraint was used to secure an object from falling and endangering a worker.&quot;</p>\n<p>The defendant is also accused of failing to ensure &quot;an area that could endanger workers due to falling materials was barricaded or effectively guarded to prevent entry by workers,&quot; among other charges.</p>\n<p>EllisDon did not immediately respond to a request for comment.</p>\n<p>The charges are not related to a February 2024 accident at the $6.5-billion development where a worker was killed by a load that fell from a crane.</p>\n<p>EllisDon Corp. was fined $515,000 by the workers&#39; safety agency WorkSafeBC after Yuridia Flores was killed by a 9.6-metre-long mould that fell 26 storeys as it was being lifted from one floor to the other.</p>\n<p>No details were provided for the October 2024 incident that led to three of the charges the company now faces.</p>\n<p>EllisDon is also accused of failing to &quot;ensure the activities of employers, workers and other persons at the workplace relating to occupational health and safety were co-ordinated.&quot;</p>\n<p>The prosecution service says the next court appearance in both cases is an arraignment hearing scheduled for Jan. 20.</p>\n<p>This report by The Canadian Press was first published Dec. 11, 2026.</p>\n<ul><li><a href=\"/submissions/typo?p=fkBS-xj3RiVbjHC2ssIo4uLE70oZWbeKeATLcOfU6TtzWHchrJ0__IjSkQZX1XODpB1Aj7Aiz_H1OkCNcIO-I0Mxx21lglM4AMRyxkI8_Qqyzb0p0BGenJEljln_MFppIKMYR57j5M0zLGvl8Jzs4ZI2eLxZNQWZEMfoR63CLgBpSwsjv728RVqvZzN6i8vEkR-vS09q9DlScnqtgNRsYeOHZ2FBFRwG95gSfbMQpDdXKnvcid-RFP777kzP4UC8BejClF6hnrKm20hOf08byU0pWhMh19pQf0zM99GCJuY5W_BE0rp_7g9uOd7yP1B8fnHdVkwXcBLgiH3XQYAX4xCO9-16nSbnl40FTCty98UKejlw6zEJ4ifcL7L5W_HNK0OysI-cWre1c2GT8d8BpDN0tcvI8SGLuwqA9Nrf_iI1\" rel=\"nofollow\">See a typo/mistake?</a></li> <li><a href=\"/submissions/newstip\">Have a story/tip?</a></li></ul>\n<ul><li> 0 Shares </li> <li> <a href=\"mailto:?subject=Shared%20from%20Times%20Colonist%3A%20Contractor%20in%20major%20Vancouver%20housing%20development%20charged%20with%20safety%20violations&amp;body=https%3A%2F%2Fwww.timescolonist.com%2Fnational-business%2Fcontractor-in-major-vancouver-housing-development-charged-with-safety-violations-13123977%3Futm_source%3DEmail_Share%26utm_medium%3DEmail_Share%26utm_campaign%3DEmail_Share%0D%0A%0D%0AAlso%3A%20be%20sure%20to%20check%20out%20all%20of%20today%27s%20latest%20news%20at%20https%3A%2F%2Fwww.timescolonist.com%0D%0A%0D%0ALike%20getting%20your%20news%20by%20email%3F%20Sign%20up%20for%20our%20newsletter%20at%20https%3A%2F%2Fwww.timescolonist.com%2Fdaily\" target=\"_blank\" class=\"sc-item sc-item-em noparams clearfix ga ga-ext\" data-ga-category=\"Share\" data-ga-action=\"Email\" data-ga-label=\"National Business\"> <i class=\"ic ic-email-o ib\" aria-hidden=\"true\"></i> Share by Email </a> </li> <li> <a href=\"https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcontractor-in-major-vancouver-housing-development-charged-with-safety-violations-13123977\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-fb noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"facebook\"> <i class=\"ic ic-facebook-w ib\" aria-hidden=\"true\"></i> Share on Facebook </a> </li> <li> <a href=\"https://x.com/share?text=Contractor+in+major+Vancouver+housing+development+charged+with+safety+violations&amp;url=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcontractor-in-major-vancouver-housing-development-charged-with-safety-violations-13123977&amp;via=timescolonist\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-x noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"twitter\"> <i class=\"ic ic-x-w ib\" aria-hidden=\"true\"></i> Share on X </a> </li> <li> <a href=\"https://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcontractor-in-major-vancouver-housing-development-charged-with-safety-violations-13123977\" target=\"_blank\" class=\"sm-trigger sc-item sc-item-li noparams clearfix ga ga-ext\" data-ga-category=\"NTG social\" data-ga-action=\"social share\" data-ga-label=\"linkedin\"> <i class=\"ic ic-linkedin-w ib\" aria-hidden=\"true\"></i> Share on LinkedIn </a> </li> <li> <i class=\"ic ic-print-w ib\" aria-hidden=\"true\"></i> Print </li> <li> <a href=\"sms:?body=Contractor%20in%20major%20Vancouver%20housing%20development%20charged%20with%20safety%20violations%20https%3a%2f%2fwww.timescolonist.com%2fnational-business%2fcontractor-in-major-vancouver-housing-development-charged-with-safety-violations-13123977\" class=\"sc-item sc-item-sms noparams clearfix ga ga-ext hidden-md\" data-ga-category=\"Share\" data-ga-action=\"Text\" data-ga-label=\"National Business\"> <i class=\"text-hide ic ic-sms-w ib\">Share via Text Message</i> </a> </li></ul>\n<h2>More National Business</h2>\n<h2>Featured Flyer</h2>\n<h2>Featured Local Savings</h2>"
     },
     {
       "title": "Fixed mortgage rates could ease in 2027: Desjardins",
@@ -1039,6 +1027,18 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
+      "title": "Bank Of Canada Increases Interest Rate Dec. 9, 2026",
+      "link": "https://news.google.com/articles/CBMijAFBVV95cUxPQ3RhYzZnTWdkby1pVmY2WVBMS2ZGWm9NM3IwTFp2aDVZMktQckVsd0VKOXFtTVVZeS1zUUxIT0l5MmhOVHQ5eWhJSGh0aEpNeXFadUEyUUhWYVVhWFQ2RWtrUmx6aGxDdWdOY2xqcXdib2NXdmQ3bFVsZi1SM1B1a01Zeml5UWd2SFd0dg?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnott",
+      "_publisher": "Hamre Real Estate Team",
+      "_pubUrl": "https://www.weknowottawa.com",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
       "title": "Bank of Canada raises key interest rate to 2.75% amid inflation concerns",
       "link": "https://news.google.com/articles/CBMirAFBVV95cUxNMnlXMk1IaXVPR18wQVpINHY3SFF1X3Nud0R3TUcwTUdzUXgtUFpFQXM5WUt3SFZfQzgxUlJZX1V1NnoxTmxnVjNtRTNnZ3dOXzktdG5hUlJqNHBoc0JoUDVrT0ZkLUJUYV84bThhUVpGMFJ6ZkE2NHNKVGxXYWlzOU1jay16VU5LeUszZHNya1BIU1Zwckc3ZDJ2UHZXR3A5dWJIekdoV3FMRGR0?oc=5",
       "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
@@ -1084,6 +1084,18 @@
       "_src": "gnboc",
       "_publisher": "Yahoo! Finance Canada",
       "_pubUrl": "https://ca.finance.yahoo.com",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Rent growth slows in 2026 as national vacancy rate hits 4.2%: CMHC",
+      "link": "https://news.google.com/articles/CBMisgFBVV95cUxPcjR5RDdYMkE3YTdoY0ZIMkpwTGpzdjNYaXpPRWxPTVZGbmE1VmQyWUdhVmt3QUZKVWZpUkcyNUJpbHNWY0JfVzBqbmxxRFZyWlVpOEJzUDhVYVZtRmY3MG5FRW9mclJxTGg0RS1FQV9HbXlGbWNmbVNnQmYyeXpVdGpwSWdvNTZlaUVyT3JuX2RKdXRvMDRxVi1YbnVhTGN4RFUtNldaTkZWa2xCNEl4Nm1B?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnmort",
+      "_publisher": "Canadian Mortgage Trends",
+      "_pubUrl": "https://www.canadianmortgagetrends.com",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -1159,15 +1171,15 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "Toronto home prices holding up better than surrounding cities since 2022 peak: report",
-      "link": "https://news.google.com/articles/CBMikwFBVV95cUxOYm40OTJ5VG4tdnRHRmtMQUJrQzhHcWJ4cWlIOEVNOXRUTF91Y2dESndpekZQNlBpNG9GdWlHYXdmS3pwaVdEZGdpOXAxT2Q4bm8tMDI0SjI0RlFEdzZNZGNlV3ZMS1Y5a3ktWjRFeEJnSkM2bERlU1paZC1wa1lNc1l4a3kzeW9LbDRReDQ2SXcwNEE?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "title": "Cadillac Fairview opens Ottawa’s Rideau Registry in multifamily push",
+      "link": "https://news.google.com/articles/CBMiiwFBVV95cUxQal9KRkEwcTBUMkZxajFzZy1xcW1HMHJyRW43ZXZNMUtld3NneU9Cb3NZZktUTHRDTy02SThpdllHQUZ4NHNlblh1OGdBTzliTnFtdkRPTVlkU2trT3d6Mld6bnVKaEwtV3VUTDVpM0RaOEhsX3ItMGxGWno4a2RDTEJhdk5paTU2NEY4?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
       "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "content": "",
       "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnontre",
-      "_publisher": "TorontoToday.ca",
-      "_pubUrl": "https://www.torontotoday.ca",
+      "_src": "gnott",
+      "_publisher": "RENX",
+      "_pubUrl": "https://renx.ca",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -1360,6 +1372,18 @@
       "_src": "gnott",
       "_publisher": "Fraser Valley Real Estate Board",
       "_pubUrl": "https://www.fvreb.bc.ca",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Ottawa’s Housing Future",
+      "link": "https://news.google.com/articles/CBMiT0FVX3lxTE9NY1BOVHVKRW90OEU3cmNvZEJXVy1SQmhIdk1mTXhzeWFhTFprT1pMbElHSVhOMWUycjYydXRlend5c1hnUHRGTS1VQkdfaWs?oc=5",
+      "pubDate": "Sun, 01 Nov 2026 07:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnott",
+      "_publisher": "Ottawa Business Journal",
+      "_pubUrl": "https://obj.ca",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -1603,18 +1627,6 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "Retail Insider “Policy &amp; Regulation Report”: Affordability Promises Collide With Retail Costs",
-      "link": "https://news.google.com/articles/CBMi1gFBVV95cUxNRVh6LU9YTlhJME1pZ1B4VGlBTFFyOUNIb1NZNkVyYVh4RE9iQVFaWHBEbXZTVnJKZTVabG0tRFpBV28wM3NaTWEteEhYVDk0WEFsMi1nNXhmRXBxQV9qTF9QOFVlZE5sRTZZV2dGV3FwNlM5eVlUMmZvZGxkZl80cDBzLWdVNlQ0c1NLX2pIMWczc0Y4UUNYV2FvOE1KRkF1S2hncEQzdXAxYXQ1Y2NhaGc3bGVIREZrYVhwVWt1RGJUX1c0X2pMR0VYX2JPTzE0RVZ1THFR?oc=5",
-      "pubDate": "Fri, 07 Aug 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnpolicy",
-      "_publisher": "Retail Insider",
-      "_pubUrl": "https://retail-insider.com",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
       "title": "4 high-rise building development proposed for Scouts Canada HQ in Ottawa",
       "link": "https://news.google.com/articles/CBMisAFBVV95cUxPQjdKYjM2aV9LVGdnN2JONWdlR1BkMkYwRDlJOXJydm5CNDYtRTFibEYyQ1Nwb3lRdjRJZW84WEtqOEJZSjZxa3BUMVRxc201bWp2ZWJadmNtbkc2SGpmaHJ1VGFHU3o2SjV2M2Y2RE1lalN6YWlmMjM3dFhjZGl4cENZM1VhOXd1TklSdkg0Nm1oVE51cGpBcGhUcW9uRWZ2a0RTM3NkSWpFQjRqSmxJWA?oc=5",
       "pubDate": "Thu, 06 Aug 2026 07:00:00 GMT",
@@ -1699,18 +1711,6 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "CREA Revises Resale Housing Market Forecast",
-      "link": "https://news.google.com/articles/CBMizgFBVV95cUxQZjZYZzUtVjFHc2JDZ0NQN3ZwSjRqYTBWcEFvYk9IRUdlVVNydEl2c0NRaFgxQlpWaU9ILUgwbVhuNGJFLVl2dG9ZVXZFVzRhTWdKYkNQVVppUXZYM2R0N3psUHhVbmVmOUx5Tzg2NG0wLWJjYXBvamxHTHJYWFBKLWt1dnlrdnNJWVVPZ25HalhNQ3RkdGkwSWFSeG1VOUtmaEJ2QWVIY3BMYVJkX3ZxLXdzVE1aSllnZU9kNEJzSllCU1gxUXFDME1FdDJCQQ?oc=5",
-      "pubDate": "Wed, 15 Jul 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnott",
-      "_publisher": "crea.ca",
-      "_pubUrl": "https://www.crea.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
       "title": "Ottawa committee approves 12-storey affordable housing development in Little Italy",
       "link": "https://news.google.com/articles/CBMiugFBVV95cUxPdkwyODBwRXRzQnk3alNWQk5ZOEtRcWhLSUtNV0lFN0t6VzVDOFUxb3hFck43WUdfT0xCOVQ2MEd4bWFyRWFYWGlaWW5qazlHQUFVZnZheUpSMmZDa3NBeXVjZUpBdEN6cUtJU3I3RS1pcHJHYXM5VjJvWXd1cWxpS2lzSkNpbmd1WTVNcmMzUVhpbjVlSE9UX2p3UzZnbnZQdjFVWEtIUkN5VkNnazVEN2xvQ194am1rQlE?oc=5",
       "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
@@ -1759,30 +1759,6 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "May home sales down in Ottawa, but CREA says momentum building",
-      "link": "https://news.google.com/articles/CBMiWEFVX3lxTE5jYjVEVE1tM05Ta0dYb1dZa240dWh2N1htc0I1RUFRU2RUQkRlY0lsTXJEaHZRS18tTE40ZEpWakxmUVhLalRpcDNLbjFuMGtmQmZEVTdqX2g?oc=5",
-      "pubDate": "Tue, 16 Jun 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnott",
-      "_publisher": "Ottawa Business Journal",
-      "_pubUrl": "https://obj.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "Ottawa Real Estate Market Update: May 2026 — What Buyers &amp; Sellers Need to Know",
-      "link": "https://news.google.com/articles/CBMirgFBVV95cUxNU1JWSUYtYlZ3TVpYd3RvOGRpUVZQQjN5S2NIakNadmwyT0NNR2gwRXQzbnJLZEpsNUpXbkRWMU1TOGFaa01NQms3N21yNVRLck9zZkJLRkJyTXJGeFdnUXFNWGZlclVPLTU3bWgxVmRsRnNXaW1QQnlLOFFJTHJFTGlSN0pSSWxRU1l5OVlDa2FyNG5CX2oteXhPZDlFV1FtTVlOTkpZLUZRSHZBZUE?oc=5",
-      "pubDate": "Sat, 06 Jun 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnott",
-      "_publisher": "weknowottawa.com",
-      "_pubUrl": "https://www.weknowottawa.com",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
       "title": "6250 Hazeldean Road: Minor Zoning By-law Amendment and Site Plan",
       "link": "https://news.google.com/articles/CBMiuAFBVV95cUxQWkVnYmpoMUdHdnRlVDNXYzI1YkNLU1RMUy1RNDJWenZyeTdnY1NrYXo1WjhnamVSVnFxdlRIZEFVX19DMGdMRU1oWDQxczNQbEl4OG1XQjVMeElDWjdtcXNwTDY5RV9WLU1TemRCb1lsVzNkMVRzMVF1YlJEV3hPRFBNZ21DdDdpMGp1X3liaUhzcEN2T3UyelhHTEpDc0VGWmxrdW5BMEVRcW96dTFUNXg1LTFDMERw?oc=5",
       "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
@@ -1792,6 +1768,18 @@
       "_src": "gnottdev",
       "_publisher": "Glen Gower",
       "_pubUrl": "https://glengower.ca",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "RBC report says modular construction key to easing Canada’s housing crisis",
+      "link": "https://news.google.com/articles/CBMirgFBVV95cUxQUmJiSjI4YV9fZm1uTzlNdEFJSmpLY1pRWi1pc2lLMnhMVEpESDBvalpBTXpOd0dzTERvM21FZFE1LWI3ckdGdVBhUFRTT2xLdnhLNjUtVnRYV2ZKT2IwaEUwYnFmTW9nUl9XSy1hZUQ2TkdSRElWN09zMDBnM0N0eFlraVJMRUEyYlExdzFBNzlUQnlsS3JzTFVmak1Dcm9pVm1JTnRkVXNONFMtOWc?oc=5",
+      "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnpolicy",
+      "_publisher": "Ontario Construction News",
+      "_pubUrl": "https://ontarioconstructionnews.com",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -1843,6 +1831,18 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
+      "title": "Logement préfabriqué : le pari réglementaire de Maisons Canada",
+      "link": "https://news.google.com/articles/CBMid0FVX3lxTE5PVDBfbXNFekc2U3VqeHEwSEFMdnFKbncwVkRYSlpyNFFwREptaGdoWTdHWkhiaUVMSFhHaGtXbFZLU2ctNUd0VU1SM0o0SzFVa2lCOWk3WVlaZGZBTmk2Mk1BSEtKa0FEY25NTHQ4eGk1QmNMcjlJ?oc=5",
+      "pubDate": "Thu, 05 Feb 2026 08:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnpolicy",
+      "_publisher": "Policy Options",
+      "_pubUrl": "https://policyoptions.irpp.org",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
       "title": "Ottawa's zoning overhaul faces final vote Wednesday: here's what's at stake",
       "link": "https://news.google.com/articles/CBMivwFBVV95cUxOQXZSRTZKMnA5c2JXQ0hCZ3ViRlpwbjZXQlVjVC1NS3lWT0lGZG5pcWdIQ1IyVUJ3cWtwYU9mYnlod2NPM2l4UU91NVNmUFA3ZWp6NHE3cHplU2ZkUkEtOWI2d2UtRzdEdkE5WXRKbmtNUU1CZVFyZ0x1cHdYWGRob2syYkVZUExsMGpsTEpHZ2ZEUDh0T253OEt6NElnMlk1djhsMUtCTmJ6WWEzSW42LTdCR0xrbWlabm9WUUp3VQ?oc=5",
       "pubDate": "Tue, 27 Jan 2026 08:00:00 GMT",
@@ -1852,18 +1852,6 @@
       "_src": "gnottdev",
       "_publisher": "CBC",
       "_pubUrl": "https://www.cbc.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "BANC - Out of Reach: Unlocking Canada’s housing affordability crisis",
-      "link": "https://news.google.com/articles/CBMi0gFBVV95cUxOZVFiOUdKOWg5MnZ6NUpUNHl1SkhjZzItWWw2UHhWbUptQ2lpMHlmYUR2UkhSWWk5OXQ0cnBKd1RwSWFScUo2MU4weWhUTHZGdkJ0WUJYaXZzT1U3X01memxkY2otLXdrbkV0TTdndDlvZjNXVlNnanAwVWVYRkxGVW14TjRqbGlTMlhIS213QzBCS2FkVTRkaTEtUkQteFdjc0F0UW95YUNKR2xlb1EzMXQ0ZkdBLS1XNksycDlIZGUwVUloSVBjNnNZdG9jRmlhTWc?oc=5",
-      "pubDate": "Tue, 20 Jan 2026 08:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnpolicy",
-      "_publisher": "SenCanada.ca",
-      "_pubUrl": "https://sencanada.ca",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
