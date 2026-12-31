@@ -1,6 +1,6 @@
 {
-  "ts": 1798677852706,
-  "fetched": "2026-12-31T00:44:12.706Z",
+  "ts": 1798717474695,
+  "fetched": "2026-12-31T11:44:34.695Z",
   "sources": [
     {
       "id": "cmt",
@@ -89,6 +89,85 @@
   ],
   "items": [
     {
+      "title": "Toronto man shows you don’t need to be a tech expert to create an app",
+      "link": "https://www.bnnbloomberg.ca/business/technology/2026/12/31/toronto-man-shows-you-dont-need-to-be-a-tech-expert-to-create-an-app/",
+      "pubDate": "Thu, 31 Dec 2026 11:14:50 -0400",
+      "description": "A Toronto man is proving that you don’t need a background in technology, coding knowledge, or a big budget to develop your own app.",
+      "content": "<media:description type=\"plain\"><![CDATA[Mick Brown, next to a new fitness app he developed through the help of AI. \n(CTV News)]]></media:description>",
+      "thumbnail": "https://www.bnnbloomberg.ca/resizer/v2/SOG5FKRIENHOXGGZAUW5HMJRXU.jpg?auth=ac8c3fd9572f62ae45ca412631357b10e48e2246fe5c43819792138c60bfac87&amp;smart=true&amp;width=1920&amp;height=1080",
+      "_src": "bnn",
+      "_ogDesc": "A Toronto man is proving that you don’t need a background in technology, coding knowledge, or a big budget to develop your own app.",
+      "body": "<p>A Toronto man is proving that you don’t need a background in technology, coding knowledge, or a big budget to develop your own app.</p>\n<p>What makes Mick Brown’s accomplishment remarkable is that the 62-year-old, who has worked as a plaster, as well as sales and real estate, developed the app entirely on his own using artificial intelligence.</p>\n<p>“I’m a two-finger typer and so app development wasn’t even on my radar at all,” Mick Brown said in an interview with CTV News. “AI advanced so much that I was able to do it.”</p>\n<p>Brown, who is passionate about aging better has created a fitness and wellness app called HeyUp, designed to help middle-aged and older adults incorporate simple movement breaks and bodyweight exercises into their daily routines in the comfort of their homes without worrying about going to a gym.</p>\n<p>“As we get older, we don’t have time to actually go to the gym, it’s always an excuse. So that’s the reason why I came up with HeyUp,” Brown said.</p>\n<p>Brown says his passion for fitness grew when he turned 53 and noticed his metabolism slowing down.</p>\n<p>Brown relied on a technique known as vibe coding that allows people to create software using natural language instructions rather than writing traditional computer code.</p>\n<p>Using AI tool Codex along with some YouTube tutorials, Brown was able to turn his idea into a functioning app in just a few months.</p>\n<p>“It was really simple. I just input a prompt into Codex and it showed me what to do,” he said.</p>\n<p>Brown says he didn’t even need to type out all his instructions, instead speaking directly to AI tools to explain what he wanted the app to do.</p>\n<p>In just a matter of months, the AI program helped him build the app’s features and prepare it for release on Apple’s App Store.</p>\n<p><b>AI opening doors for entrepreneurs</b></p>\n<p>Computer science professor Daniel Zingaro says advances in artificial intelligence are making software development accessible to people who previously lacked the technical skills or financial resources to pursue their ideas.</p>\n<p>“Programming has this reputation of being this super precise, specialized skill. Now, if you can clearly describe a problem, you can build an app to solve it,” Zingaro said.</p>\n<p>Zingaro says AI tools are dramatically reducing the time and costs traditionally associated with creating software.</p>\n<p>Projects that once required teams of developers and years of work can now, in some cases, be completed in a matter of days.</p>\n<p>“I would say it’s something that just wasn’t feasible for a lot of people,” he said.</p>\n<p>Zingaro says vibe coding it also great for creating apps for personal and internal use. He recommends that any new developer relying on artificial intelligence have an expert take a look at the coding especially if the app takes off.</p>\n<p>“If the app gets serious and you are collecting data, I would personally advise having an actual security expert take a look at this and tell you if they see anything that is in terms of the security and that that can help you as well.”</p>\n<p><b>App is just the beginning</b></p>\n<p>Brown says HeyUp has already been downloaded more than 300 times on Apple’s app store.</p>\n<p>He’s continuing to use AI agents to help update the app and market it to potential users, and said he is also brainstorming new ideas for other apps on topics he’s interested in.</p>\n<p>The experience has opened his eyes to opportunities he never thought possible, and believes others can benefit from the technology regardless of their age or professional background.</p>\n<p>“AI has just changed the game. It’s levelled the playing field not just for me, but for anybody. As long as you’re willing to embrace it, that’s the key.”</p>\n<ul><li><a href=\"https://www.cp24.com/faq/2026/03/05/how-to-set-cp24-as-your-preferred-source-on-google/\" target=\"_self\" rel=\"\" title=\"https://www.cp24.com/faq/2026/03/05/how-to-set-cp24-as-your-preferred-source-on-google/\"><b>How to set CP24 as your preferred source on Google</b></a></li><li><a href=\"https://www.ctvnews.ca/about-us/faq/article/how-to-set-ctv-news-as-your-preferred-source-on-google/\" target=\"_self\" rel=\"\" title=\"https://www.ctvnews.ca/about-us/faq/article/how-to-set-ctv-news-as-your-preferred-source-on-google/\"><b>How to set CTV News as your preferred source on Google</b></a></li></ul>"
+    },
+    {
+      "title": "Canada’s auto industry cautiously optimistic as Trump’s tariff increase looms",
+      "link": "https://www.bnnbloomberg.ca/tariffs/2026/12/31/canadas-auto-industry-cautiously-optimistic-as-trumps-tariff-increase-looms/",
+      "pubDate": "Thu, 31 Dec 2026 10:00:00 -0400",
+      "description": "There is cautious optimism that Canada will avoid Donald Trump’s threatened tariff increase on Canadian vehicles and auto parts on Jan. 1, but the automotive industry is still bracing for what would amount to a devastating blow.",
+      "content": "",
+      "thumbnail": "https://www.bnnbloomberg.ca/resizer/v2/Q5ALRWRHQJCLDBMFPGKT4WFKVU.jpg?auth=75723d2d6a40e6dabe3250f2719dffe5820c22be0f56a649d5ba21d01e63d11b&amp;smart=true&amp;width=1920&amp;height=1080",
+      "_src": "bnn",
+      "_ogDesc": "There is cautious optimism that Canada will avoid Donald Trump’s threatened tariff increase on Canadian vehicles and auto parts on Jan. 1, but the automotive industry is still bracing for what would amount to a devastating blow. ",
+      "body": "<p>OTTAWA — There is cautious optimism that Canada will avoid U.S. President Donald Trump’s threatened tariff increase on Canadian vehicles and auto parts on Jan. 1, but the automotive industry is still bracing for what would amount to a devastating blow.</p>\n<p>“A 50 per cent tariff on auto parts will shut the industry down on both sides of the border within a week,” said Flavio Volpe, president of the Automotive Parts Manufacturers’ Association.</p>\n<p>After trade talks collapsed in August, Trump took to social media and threatened to increase tariffs from 25 to 50 per cent if no trade deal was reached by this Friday.</p>\n<ul><li><a href=\"https://www.ctvnews.ca/about-us/faq/article/how-to-set-ctv-news-as-your-preferred-source-on-google/\" target=\"_self\" rel=\"\" title=\"https://www.ctvnews.ca/about-us/faq/article/how-to-set-ctv-news-as-your-preferred-source-on-google/\"><b>How to set CTV News as your preferred source on Google</b></a></li></ul>\n<p>No executive order or proclamation has been signed to signal they’re being implemented, and while Trump’s unpredictability has been something officials have had to contend with, they’re taking his threat seriously.</p>\n<p>“It’s about $100 million worth of auto parts that cross the border in either direction every single day. If there was a 50 per cent tariff, American assemblers on the other side would have to pay a $50-million bill every single day,” Volpe said.</p>\n<p>“There’s no way in which they put these tariffs on and we don’t reciprocate, so they’re going to go in both directions. Nobody can pay that bill.”</p>\n<p>Eve Loignon-Giroux, a spokesperson for Canada-U.S. Trade Minister Dominic LeBlanc, said in a statement Wednesday that “Canada is working to secure the best outcome for Canadian workers and businesses in ongoing talks with the U.S. administration. Any arrangement must lower tariffs, support Canadian workers and protect Canada’s sovereignty, while keeping a mutually beneficial relationship.”</p>\n<p>The White House did not respond to a request for comment.</p>\n<p>In an interview on CTV’s Power Play earlier this month, U.S. Ambassador to Canada Pete Hoekstra told Vassy Kapelos that while he believes there’s a “high probability” that higher tariffs are coming, there could be an exit strategy if trade talks progress to a level that satisfies Trump.</p>\n<p>“(Trump has) demonstrated once before that … he will alter his strategy, and that there would be an off-ramp and that these tariffs would not be imposed,” Hoekstra said.</p>\n<p>Highlighting just how integrated the industry is, a part can cross the border up to eight times before becoming a piece of a finished vehicle, Volpe said.</p>\n<p>“If you can’t get seats from London into your Jeep in Ohio, you don’t build that Jeep. And if you don’t build that Jeep, you’re not ordering your wheels from Kentucky, or your windows from Illinois. It shuts everything down, and that’s what’s being threatened right now,” Volpe said.</p>\n<p>“They keep saying they’re not bluffing, and I keep saying you probably should be bluffing. I think there’s real deliberation over the consequence of following through on this threat, unlike any other threat to this point in time.”</p>\n<p>Lucas Malinowski, president and CEO of Global Automakers of Canada, said that since the initial tariffs came in, there’s been a significant decrease in the share of new vehicles sold in Canada coming from the U.S. and a massive reduction of jobs in the U.S. auto sector.</p>\n<p>“I’m hopeful that there’s a recognition here that increasing those tariffs even further, adding tariffs onto parts, wouldn’t just hurt the Canadian auto industry; it would significantly damage the U.S. auto industry, which is the exact opposite of what the administration said it wants to do,” Malinowski said.</p>\n<p>“We’ve had hectic policy changes, potential tariff and trade policy changes signaled that don’t come into effect. So really, we don’t start worrying too much until something is in writing and something is really in place.”</p>\n<p>International trade lawyer John Boscariol believes Trump’s threat is largely a negotiating tactic.</p>\n<p>“I think there’s a good chance we’re going to see a postponement and continued negotiations by the parties to reach some kind of resolution that will take us into January of the new year,” he said.</p>\n<p>At an unrelated news conference on Wednesday, Ontario Premier Doug Ford said he hadn’t heard any update on the tariff front.</p>\n<p>“We will continue moving forward no matter if Donald Trump is there or not. We’re still going to still drive our economy, we’re still going to see growth,” Ford said.</p>\n<h2>Related Stories</h2>"
+    },
+    {
+      "title": "Can Canada’s incredible shrinking REIT sector survive?",
+      "link": "https://news.google.com/articles/CBMilgFBVV95cUxNQWc5cXBWa204MHpOc3lzNzRkMTZEYVJNdjR3RGgxR2xLTTZRaUxBX2R2STQ0c2pobU5RUkVSZWphS2hhZng5Z3EwSmp5LXNjS1pDWExydHk0YVlXa1pZSTNsZ2ZvWk1DUWZodnFSaW5kWjlvWVc4dGFDRkNLUTlodHlFV0NzdFd0bmRLN3hOLXI1Q1ZXWnc?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 11:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnre",
+      "_publisher": "Financial Post",
+      "_pubUrl": "https://financialpost.com",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Sudbury Property in 2027: November Median, Days on Market and District Prices",
+      "link": "https://news.google.com/articles/CBMiyAFBVV95cUxQa0lhdnBnOFlpTlk0YXVWNDgwV2o1U2h5N2NNUmdFUkh1UzNiZ29UcktvWFBxVm1TbGtxaXhsR0RwZWQwNVl5aHIxZUhKelVJTVBhTGZnYkhlYllhSW03NmpiVWVFcG45Z0ExX2ZjdE04TGdRVjNsRzlaY2xHcnN0ZXlsZzN5Mm5CN0pTR1RuSFViSFNoNE1TTTBkYXNILXUwWXQ1WWdjbW0wSVZwYjl5U0hsNDZVYXc0Y3ZIYjRpQ3pKWnowelM3MA?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 09:28:30 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnontre",
+      "_publisher": "stupidDOPE",
+      "_pubUrl": "https://stupiddope.com",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "AI advances could weaken internet encryption, U.S. agencies warn",
+      "link": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/31/ai-advances-could-weaken-internet-encryption-us-agencies-warn/",
+      "pubDate": "Thu, 31 Dec 2026 03:16:12 -0400",
+      "description": "U.S. agencies warned on Wednesday that AI could threaten encryption standards widely used to protect internet users, urging organizations to strengthen their cyber defences.",
+      "content": "<media:description type=\"plain\"><![CDATA[The inside of the National Security Agency headquarters is pictured in Fort Meade, Md. (Brooks Kraft / Corbis Historical / Getty Images/ File via CNN Newsource)]]></media:description>",
+      "thumbnail": "https://www.bnnbloomberg.ca/resizer/v2/IK4KWHC3BFEG3A6KEJRNZU6SFU.JPG?auth=800e344b10d614573c770cc6f7274ebb9a54648e6d6430e5fb00e3253f674a6b&amp;smart=true&amp;width=4992&amp;height=3328",
+      "_src": "bnn",
+      "_ogDesc": "U.S. agencies warned on Wednesday that AI could threaten encryption standards widely used to protect internet users, urging organizations to strengthen their cyber defences.",
+      "body": "<p>U.S. government agencies warned on Wednesday that artificial intelligence could threaten encryption standards widely used to protect internet users, urging organizations to strengthen their cyber defences.</p>\n<p>The <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/\" rel=\"\">statement</a>, released by the National Security Agency, the White House cyber office and others, marks the first time that federal agencies have publicly identified potential vulnerabilities in the cryptography that underpins the internet. <a href=\"https://www.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl\" rel=\"\">Cryptography</a> is the process of encoding information, such as online bank statements or private emails, to protect it from hackers.</p>\n<p>The statement identified four categories of cryptographic algorithms that could be at risk from rapidly advancing AI. At the moment, there is not an immediate or widespread risk of a cyberattack exploiting such weaknesses in the cryptography that underpins the internet. But U.S. officials on Wednesday said demonstrations from AI labs such as Anthropic and OpenAI prompted a public call for organizations to adopt stronger defences.</p>\n<p>“Urgency has increased” to transition to more secure encryption standards because of the AI labs’ breakthroughs, a senior administration official told reporters on Wednesday.</p>\n<p>Many major companies and government agencies have already moved away from the most at-risk algorithms. But the fourth category concerns “<a href=\"https://www.cnn.com/2026/05/17/science/quantum-computing-cybersecurity-q-day\" rel=\"\">elliptic curve cryptography</a>,” which helps protect users’ connections to websites, send encrypted messages through popular apps and other activities.</p>\n<p>“Elliptic curve cryptography should be quickly transitioned” to more secure methods, the agencies said on Wednesday.</p>\n<p>Modern cryptography generally uses public and private “keys,” or strings of numbers, to scramble and decrypt information sent between two parties. A second senior administration official told reporters on Wednesday that AI labs had “presented to us mathematical ways to speed up” ways to reveal private keys.</p>\n<p>The U.S. government for several years has been urging organizations to develop a plan to transition to so-called “post-quantum” cryptography, or cryptography that can withstand attacks from powerful quantum computers. The United States, China and other powers are in a race in develop such a computer.</p>\n<p>Wednesday’s government announcement was not meant to cause panic but to double-down on more secure computing methods, experts told CNN.</p>\n<p>“The security we get from cryptography depends as much on our ability to replace it as it does on how difficult it is to break,” said Ryan Hurst, a cryptography expert and founder of security firm Peculiar Ventures. “Historically, we’ve measured cryptographic migrations in decades. We may no longer have that luxury.”</p>\n<p>The U.S. government disclosure ends weeks of uncertainty about the threat posed by advances in AI to existing forms of cryptography.</p>\n<p>On Dec. 2, the NSA confirmed that frontier AI labs made “recent discoveries that impact the security of some cryptographic systems currently in use” and urged organizes that protect classified information to “immediately accelerate the transition to post-quantum cryptography.”</p>\n<p>In a rare joint statement that same day, tech giants Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle endorsed moving faster towards stronger cryptography but offered no details about the breakthrough.</p>\n<p>“Without solid information, people are panicking, and panic is an expensive way to do major IT upgrades,” Christopher Soghoian, a technologist and privacy advocate, <a href=\"https://soghoian.net/blog/silence-at-nist-panic-on-x/\" rel=\"\">wrote</a> this month.</p>\n<p>Hurst, who previously worked at tech firms like Google and Microsoft, said the transition to stronger cryptography will be challenging for many organizations.</p>\n<p>“I’m optimistic about the long term,” he said. “It’s the transition from where we are today to where we need to be that concerns me.”</p>\n<h2>Related Stories</h2>"
+    },
+    {
+      "title": "Commercial outlook: Is a full rebound on the way in 2027?",
+      "link": "https://www.mpamag.com/ca/specialty/commercial/commercial-outlook-is-a-full-rebound-on-the-way-in-2027/601731",
+      "pubDate": "2026-12-31T05:00:00Z",
+      "description": "From Toronto&#x2019;s office comeback to higher investment volumes and the bond yield headwind, the commercial market saw some encouraging signs last year",
+      "content": "&lt;p&gt;From Toronto’s office comeback to higher investment volumes and the bond yield headwind, the commercial market saw some encouraging signs last year&lt;/p&gt;&lt;img src=\"https://cdn-res.keymedia.com/cms/images/us/074/0373_639334528925312125.png\" alt=\"\" style=\"max-width:240px\" /&gt;",
+      "thumbnail": "https://cdn-res.keymedia.com/cms/images/us/074/0373_639334528925312125.png",
+      "_src": "mpamag",
+      "_ogDesc": "From Toronto&#x2019;s office comeback to higher investment volumes and the bond yield headwind, the commercial market saw some encouraging signs last year",
+      "body": "<p>Canada&#39;s commercial real estate market spent much of 2026 reclaiming ground it had lost since the pandemic. Office space filled up in ways not seen in years. Investment volumes swelled. Industrial demand held firm.</p>\n<p>Yet even as conditions improved, a persistent tension ran through the year: the gap between high-quality assets and everything else kept widening, bond yields complicated the lending environment, and the uneven recovery left brokers and lenders navigating a market that moves, as one industry voice put it, &quot;at different speeds.&quot;</p>\n<h2><strong>The office comeback becomes real</strong></h2>\n<p>The year began with confirmation that Toronto&#39;s long-awaited office recovery had arrived. <a href=\"https://www.mpamag.com/ca/specialty/commercial/toronto-office-comeback-lifts-leasing-above-vacancies-for-first-time-since-2019/564252\" target=\"_blank\">In 2025, more office space had been leased than vacated in Toronto for the first time in seven years</a>, with net absorption turning positive across the GTA after four straight years of negative results.</p>\n<p>Bank return-to-office mandates &mdash; most requiring four days a week &mdash; were widely credited with driving demand for top-tier downtown space. Joe Almeida, principal and managing director at Avison Young, said the impact &quot;will be material,&quot; adding: &quot;considering these occupiers&#39; large footprints, it will be widespread and not limited to head offices.&quot;</p>\n<p>By mid-year, the momentum had broadened. <a href=\"https://www.mpamag.com/ca/specialty/commercial/canadas-office-market-posts-full-year-recovery-leaving-pandemic-woes-behind/581471\" target=\"_blank\">National office vacancy fell to 17.1% in Q2 2026</a>, down from 18.7% a year earlier, with net absorption positive for a fourth consecutive quarter &mdash; the first such streak since before COVID-19. Toronto, Calgary, and Montr&eacute;al each absorbed more than 300,000 sq ft in the quarter alone.</p>\n<p>National trophy vacancy stood at 9.4%, and in Toronto, AAA vacancy reached just 2.6% &mdash; the lowest of any Canadian city. Marc Meehan, CBRE Canada&#39;s research managing director, noted that &quot;the first stage of the Canadian office recovery was in trophy buildings and it&#39;s encouraging to see demand trickling down.&quot;</p>\n<h2><strong>Investors return &mdash; but with a sharp eye on quality</strong></h2>\n<p>The leasing recovery drew investors back in numbers. <a href=\"https://www.mpamag.com/ca/specialty/commercial/investors-are-flooding-back-to-torontos-office-sector-but-theres-a-catch/575096\" target=\"_blank\">Office investment rose approximately 262% year-over-year in Q1 2026</a>, reaching around $485 million, according to Avison Young &mdash; with large employers in financial, legal, and technology sectors leading the return-to-office charge that underpinned it. The catch, as Damon Conrad, vice-president at REMAX Canada Commercial, explained, was structural: &quot;Commercial real estate has become a two-speed market. Premium assets are performing well while older product is under increased pressure to reposition.&quot;</p>\n<p>That quality divide deepened through the year. By Q3, <a href=\"https://www.mpamag.com/ca/specialty/commercial/toronto-commercial-real-estate-investment-already-outpaces-2025/598126\" target=\"_blank\">nearly $13.5 billion in GTA commercial transactions had been recorded in the first nine months of 2026</a> &mdash; up 55% year-over-year and already above the full-year 2025 total, per Avison Young. Office investment alone reached $777 million, up 278%. GTA office availability fell to 17.6%, down 190 basis points from a year earlier. Avison Young&#39;s report noted that &quot;the improvements in the leasing market have allowed lenders to approach office assets with less apprehension.&quot; Notable deals included GWL Realty Advisors&#39; $243.6-million acquisition of 123 Front St. W. from Oxford Properties &mdash; a vote of confidence in core downtown product.</p>\n<h2><strong>Calgary industrial: a bright spot</strong></h2>\n<p>While the office story dominated headlines, <a href=\"https://www.mpamag.com/ca/specialty/commercial/calgarys-industrial-market-sees-strongest-quarterly-performance-since-2022/595085\" target=\"_blank\">Calgary&#39;s industrial market posted its strongest quarterly performance since 2022</a>. Net absorption reached 3.6 million sq ft in Q3, pushing total vacancy down to 2.9% &mdash; a three-year low &mdash; from 4.7% a year earlier. Year-to-date industrial investment in the Calgary region reached $861 million, about 10% above the same period in 2025. Avison Young pointed to rising rents, normalising borrowing costs, and improved liquidity as factors strengthening development spreads, while flagging macroeconomic uncertainty and high construction costs as ongoing headwinds.</p>\n<h2><strong>The bond yield complication</strong></h2>\n<p>The clearest challenge for commercial mortgage brokers in 2026 was not leasing demand &mdash; it was financing costs. <a href=\"https://www.mpamag.com/ca/specialty/commercial/what-persistently-high-bond-yields-could-mean-for-the-commercial-mortgage-market/593713\" target=\"_blank\">Avison Young warned in October that persistently high long-term bond yields could keep cap rates under pressure into 2027</a>, noting that yields no longer move on central bank policy alone. Persistent inflation, government borrowing, trade disruptions, energy markets, and geopolitical tension were all raising financing costs and required returns.</p>\n<p>The practical consequences for brokers were concrete. Higher cap rates mean lower valuations and smaller loans. Credit remained available, but on tighter terms, with lenders growing more cautious. National Q3 cap rate benchmarks stood at 4.55% for high-density urban multifamily, 5.85% for new single-tenant industrial, and 6.90% for downtown Class A office.</p>\n<p>The five-year Government of Canada bond yield reached 3.60% in early October, up from 3.35% a month earlier. Carey Buntain, a principal in Avison Young&#39;s Vancouver capital markets practice, was direct: &quot;For multifamily pricing, bond yields will be the dominant story for the remainder of 2026.&quot; RBC economist Carrie Freestone added that &quot;bond markets are essentially doing some of the Bank of Canada&#39;s job for them.&quot; Multifamily arrears were trending up, and CMHC-insured applications fell quarter-over-quarter.</p>\n<h2><strong>What 2027 could look like</strong></h2>\n<p>As the year closed, the picture heading into 2027 was one of cautious optimism tempered by real uncertainty. <a href=\"https://www.mpamag.com/ca/specialty/commercial/heres-what-canadas-office-market-could-look-like-in-2027/600663\" target=\"_blank\">An Avison Young survey of 200 of its own representatives found that 61% of office brokers expect leasing activity to rise in 2027</a>, with 37% expecting it to hold steady. Ottawa stood out, with 90% expecting activity to hold or rise, boosted by federal return-to-office requirements. Vancouver&#39;s demand remained concentrated in trophy and Class A buildings, with 84% expecting performance to hold or improve. Toronto&#39;s picture was more cautious: 40% of experts expected more activity, but 48% expected it to hold at current levels and 12% anticipated a decline.</p>\n<p>Limited new supply may work in tenants&#39; favour &mdash; or against them, depending on the asset. With almost nothing new delivering beyond 2027, Avison Young flagged the prospect of &quot;tightening availability, fewer inducements and rising rents&quot; for prime downtown tenants. Neil L</p>\n<p>acheur, a principal and executive vice-president at Avison Young, observed that &quot;the focus is shifting from managing space to making real estate work better for the tenants&#39; business and its people.&quot; On the geopolitical front, principal Arlene Dedier acknowledged that <a href=\"/ca/glossary/tariffs/566135\">tariffs</a> remain a live concern, but said: &quot;We anticipate that global trade agreements will be resolved.&quot;</p>\n<p>For mortgage brokers active in the commercial space, the message from 2026 is consistent: the recovery is real, but it rewards precision. Lenders are selectively backing high-quality assets with reliable income.</p>\n<p>The quality divide that defined this year is likely to deepen rather than narrow. And with bond yields likely to stay elevated, the financing math will remain demanding &mdash; making sharp file preparation and strong lender relationships as important in commercial as in any other part of the market.</p>\n<h3>Free e-newsletter</h3>\n<h3>LATEST NEWS</h3>\n<h3><a class=\"top-down-list__item--flex-title clamp clamp-3\" href=\"/ca/specialty/commercial/commercial-outlook-is-a-full-rebound-on-the-way-in-2027/601731\">Commercial outlook: Is a full rebound on the way in 2027?</a></h3>\n<h3><a class=\"top-down-list__item--flex-title clamp clamp-3\" href=\"/ca/specialty/alternative-lending/alternative-lenders-no-longer-an-option-of-last-resort-heading-into-2027/601729\">Alternative lenders no longer an option of last resort heading into 2027</a></h3>\n<h3><a class=\"top-down-list__item--flex-title clamp clamp-3\" href=\"/ca/mortgage-industry/industry-trends/2027-mortgage-market-preview-a-rebound-or-more-of-the-same/601823\">2027 mortgage market preview: A rebound, or more of the same?</a></h3>"
+    },
+    {
+      "title": "Alternative lenders no longer an option of last resort heading into 2027",
+      "link": "https://www.mpamag.com/ca/specialty/alternative-lending/alternative-lenders-no-longer-an-option-of-last-resort-heading-into-2027/601729",
+      "pubDate": "2026-12-31T05:00:00Z",
+      "description": "From a renewal-wave backdrop to record origination volumes and a landmark leadership change, the alternative lending sector proved its staying power last year",
+      "content": "&lt;p&gt;From a renewal-wave backdrop to record origination volumes and a landmark leadership change, the alternative lending sector proved its staying power last year&lt;/p&gt;&lt;img src=\"https://cdn-res.keymedia.com/cms/images/us/074/0373_639334522887521917.png\" alt=\"\" style=\"max-width:240px\" /&gt;",
+      "thumbnail": "https://cdn-res.keymedia.com/cms/images/us/074/0373_639334522887521917.png",
+      "_src": "mpamag",
+      "_ogDesc": "From a renewal-wave backdrop to record origination volumes and a landmark leadership change, the alternative lending sector proved its staying power last year",
+      "body": "<p>Canada&#39;s alternative lending sector entered 2026 facing real headwinds &mdash; a mortgage renewal wave pushing arrears higher in key markets, fresh scrutiny from the country&#39;s banking regulator, and an uncertain rate environment. By year&#39;s end, however, the sector had not merely weathered those pressures. It had emerged larger, more diverse, and increasingly viewed by brokers as a primary channel rather than a fallback.</p>\n<h2><strong>A difficult backdrop</strong></h2>\n<p>The year opened against the shadow of the pandemic-era rate cycle. <a href=\"https://www.mpamag.com/ca/specialty/alternative-lending/mortgage-renewal-wave-tests-borrowers-as-arrears-edge-higher-in-key-markets/564395\" target=\"_blank\">Canada&#39;s mortgage renewal wave was affecting millions of households</a>, with CMHC describing &quot;two distinct financial realities&quot;: acute risk in some regional pockets, and arrears still below past-downturn levels elsewhere. Toronto led projected arrears growth, with Vancouver also exposed, while Montr&eacute;al, Calgary, Edmonton, Ottawa, Winnipeg and Halifax showed more stable or modestly rising delinquency risk.</p>\n<p>CMHC deputy chief economist Tania Bourassa-Ochoa acknowledged that &quot;most Canadians have been resilient in facing significantly higher interest rates at renewal,&quot; but added that &quot;we are also seeing elevated financial stress for mortgage holders in Toronto and Vancouver.&quot;</p>\n<p>For lenders operating in the alternative space, that stress translated directly into opportunity &mdash; but also into caution. The Bank of Canada&#39;s decision to cut its benchmark rate to 0.25% at the start of the pandemic had helped spark a homebuying frenzy, only for rapid hikes of 475 basis points in under three years to end that boom and leave many borrowers renewing at dramatically higher rates. <a href=\"https://www.mpamag.com/ca/specialty/alternative-lending/mortgage-market-still-recovering-from-bocs-covid-rate-cuts-says-lender-president/595150\" target=\"_blank\">Derek Serra, president of Westboro Mortgage Investment Corporation</a>, put it plainly late in the year: &quot;I think that we&#39;re still kind of recovering from the decision to have lowered interest rates during COVID.&quot;</p>\n<h2><strong>Regulator takes notice</strong></h2>\n<p>In April, <a href=\"https://www.mpamag.com/ca/specialty/alternative-lending/osfi-flags-nonbank-lending-risk-warns-of-potential-destabilizing-on-other-lenders/571815\" target=\"_blank\">the Office of the Superintendent of Financial Institutions added to the conversation with its 2026&ndash;2027 Annual Risk Outlook</a>. OSFI ranked nonbank financial institution risk second among the top risks to Canada&#39;s financial system, behind only real estate secured lending.</p>\n<p>The regulator warned that highly leveraged nonbank firms could destabilise sovereign bond markets in a stress event, and noted that Canadian institutions&#39; exposure to private capital firms had grown considerably in recent years and was now a material part of their balance sheets. OSFI announced supervisory reviews of NBFI exposures and said it was developing a new Credit Risk Management Guideline &mdash; a signal that the sector&#39;s growth had not gone unnoticed at the regulatory level.</p>\n<h2><strong>The perception shift</strong></h2>\n<p>Perhaps the most significant development of 2026 was not any single earnings result, but a broader change in how brokers talk about the alternative channel. Senior executives from four of Canada&#39;s alternative lenders gathered at MortgageFest Canada in Mississauga to make the case that <a href=\"https://www.mpamag.com/ca/specialty/alternative-lending/why-alt-lending-is-no-longer-the-last-resort-for-brokers/596016\" target=\"_blank\">alt lending had become a primary option for many borrowers, not a backup</a> &mdash; driven not by damaged credit, but by the narrow way banks define qualifying income.</p>\n<p>Cam DelliPizzi of MCAN Financial was direct: &quot;The alternative space is part of your prime option now.&quot; Joel Cote of Haventree Bank echoed that view: &quot;It&#39;s no longer, for many, a short-term solution. For many clients that fit this profile, the alt solution is the prime solution.&quot;</p>\n<p><a href=\"https://www.mpamag.com/ca/specialty/alternative-lending/alt-lenders-say-the-sectors-growth-is-only-set-to-continue/591592\" target=\"_blank\">Grant Armstrong of WealthONE Bank of Canada</a> noted that his institution&#39;s alt borrowers carry an average FICO score of 763 &mdash; a figure he said outperforms some Big Six portfolios in certain segments. The borrower pool, as DelliPizzi put it, is vast: &quot;There are millions of Canadians that do not fit the prime Big Six credit box on a full-time basis.&quot;</p>\n<h2><strong>Growth in the numbers</strong></h2>\n<p>The sector&#39;s confidence was borne out in the results. <a href=\"https://www.mpamag.com/ca/specialty/alternative-lending/mcan-mortgage-assets-surge-on-strong-broker-originations/595698\" target=\"_blank\">MCAN Financial Group reported total assets under management up 21% to $9.4 billion</a> for the nine months ended September 30. Net interest income for Q3 rose 12% to $26.7 million, with insured originations up 27% and uninsured originations up 13% versus the first nine months of 2025.</p>\n<p><a href=\"https://www.mpamag.com/ca/specialty/alternative-lending/rfa-financial-mortgage-originations-jump-as-broker-channel-drives-q3-growth/597082\" target=\"_blank\">RFA Financial painted a similarly strong picture</a>. The company reported broker and partner channel placements of $1.5 billion in Q3, with year-to-date originations growth of 31% compared to the same period in 2025. Ben Rodney, president and CEO of RFA Financial, noted that &quot;mortgage origination growth continues to exceed last year&#39;s volumes.&quot;</p>\n<h2><strong>A leadership milestone</strong></h2>\n<p>The year also saw transition in the industry&#39;s leadership space. Among the most prominent executive news came at First National Financial Corporation, where <a href=\"https://www.mpamag.com/ca/specialty/alternative-lending/first-national-ceo-ellis-announces-plans-to-retire/568389\" target=\"_blank\">Jason Ellis, who had led the company since 2004 and overseen its growth from a $10-billion portfolio, announced plans to retire</a>. <a href=\"https://www.mpamag.com/ca/specialty/alternative-lending/first-national-taps-a-broker-channel-insider-as-its-next-ceo/589871\" target=\"_blank\">His successor, Hassan Pirnia, was named in September, effective November 2</a>.</p>\n<p>Pirnia came from BMO Financial Group, where he had led the creation of BMO BrokerEdge &mdash; the bank&#39;s return to broker distribution after a 17-year absence &mdash; with First National as a named partner. According to Mortgage Professionals Canada research, 38% of Canadians arranged their mortgage through a broker in 2026, with first-time buyer adoption reaching 48% &mdash; the highest on record.</p>\n<h2><strong>Looking ahead</strong></h2>\n<p>The industry is watching two forces closely as 2027 approaches: artificial intelligence and income verification technology. AI was identified by panelists at MortgageFest as the first of two major forces expected to shape the sector, while Equifax Canada&#39;s employment verification data being integrated into the credit bureau could soon make T4s, paystubs, and job letters unnecessary on certain files.</p>\n<p>For brokers still learning their way around the alternative channel, the advice from lenders this year was consistent: invest in education, build strong lender relationships, and get comfortable in a space that is no longer on the margins. <a href=\"https://www.mpamag.com/ca/specialty/alternative-lending/how-brokers-can-make-the-most-of-alt-lending-opportunities/582164\" target=\"_blank\">As Reaza Ali of Heartwood Financial put it</a>, brokers need to &quot;spend a lot more time and focus on the education piece&quot; as the business evolves.</p>\n<p>If 2026 proved anything, it is that alternative lending has firmly outgrown its reputation as the last resort.</p>\n<p><em>Make sure to get all the latest news to your inbox on Canada&rsquo;s mortgage and housing markets by signing up for our free daily newsletter&nbsp;<a href=\"https://www.mpamag.com/ca/newsletter?email=\" target=\"_blank\">here</a>.</em></p>\n<h3>Free e-newsletter</h3>\n<h3>LATEST NEWS</h3>\n<h3><a class=\"top-down-list__item--flex-title clamp clamp-3\" href=\"/ca/specialty/commercial/commercial-outlook-is-a-full-rebound-on-the-way-in-2027/601731\">Commercial outlook: Is a full rebound on the way in 2027?</a></h3>\n<h3><a class=\"top-down-list__item--flex-title clamp clamp-3\" href=\"/ca/specialty/alternative-lending/alternative-lenders-no-longer-an-option-of-last-resort-heading-into-2027/601729\">Alternative lenders no longer an option of last resort heading into 2027</a></h3>\n<h3><a class=\"top-down-list__item--flex-title clamp clamp-3\" href=\"/ca/mortgage-industry/industry-trends/2027-mortgage-market-preview-a-rebound-or-more-of-the-same/601823\">2027 mortgage market preview: A rebound, or more of the same?</a></h3>"
+    },
+    {
       "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
       "link": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/30/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/",
       "pubDate": "Wed, 30 Dec 2026 21:49:06 -0400",
@@ -133,17 +212,6 @@
       "body": "<p><a href=\"https://www.bnnbloomberg.ca/video/shows/market-call/\" rel=\"\" title=\"https://www.bnnbloomberg.ca/video/shows/market-call/\">Market Call</a> is Canada’s leading stock market call-in program. Every weekday, BNN Bloomberg hosts top fund managers and market analysts - professionals who handle billions in retail and institutional investments. Call toll-free at 1-855-326-6266 or email <a href=\"https://marketcall@bnnbloomberg.ca\" target=\"_self\" rel=\"\" title=\"https://marketcall@bnnbloomberg.ca\">marketcall@bnnbloomberg.ca</a>.</p>\n<h2>Thursday, Dec. 31</h2>\n<p>Brendan Caldwell, Caldwell Investment Management</p>\n<p><b>Focus: </b>North American large caps</p>\n<h2>Friday, Jan. 1</h2>\n<p><i>No show (New Year’s Day)</i></p>"
     },
     {
-      "title": "Colombia regulator rejects Canada ruling allowing Canacol to end gas contracts",
-      "link": "https://www.bnnbloomberg.ca/business/international/2026/12/30/colombia-regulator-rejects-canada-ruling-allowing-canacol-to-end-gas-contracts/",
-      "pubDate": "Wed, 30 Dec 2026 20:38:50 -0400",
-      "description": "Colombia’s companies regulator rejected on Wednesday a Canadian tribunal’s decision to allow gas producer Canacol Energy to end two natural gas supply and transportation contracts with CoreX and Petromil as part of Canacol’s restructuring.",
-      "content": "<media:description type=\"plain\"><![CDATA[A Colombian flag waves in Cartagena, Colombia, on Monday, Sept. 26, 2016. (AP Photo/Fernando Vergara)]]></media:description>",
-      "thumbnail": "https://www.bnnbloomberg.ca/resizer/v2/GRIETGSWIHBDQDMQQ727VNHPTE.jpg?auth=2db2bfec86f6df5e44fc044fa404ded77630aaafe54e6b6eb8bba12361036443&amp;smart=true&amp;width=1020&amp;height=573",
-      "_src": "bnn",
-      "_ogDesc": "Colombia’s companies regulator rejected on Wednesday a Canadian tribunal’s decision to allow gas producer Canacol Energy to end two natural gas supply and transportation contracts with CoreX and Petromil as part of Canacol’s restructuring.",
-      "body": "<p>Colombia’s companies regulator rejected on Wednesday a Canadian tribunal’s decision to allow gas producer Canacol Energy to end two natural gas supply and transportation contracts with CoreX and Petromil as part of Canacol’s restructuring.</p>\n<p>The Court of King’s Bench of Alberta’s June decision authorized Calgary-based Canacol to terminate 19 contracts with 12 companies, including Colombia’s CoreX and Petromil.</p>\n<p>Canacol said in a hearing on Monday with the regulator that it had renegotiated 15 contracts and ended two others. Colombian regulatory approval is a key prerequisite for Canacol to sell its assets in the South American nation.</p>\n<p>According to Juliana Ochoa, deputy superintendent for insolvency proceedings at Colombia’s Superintendency of Companies, the termination of the contract with CoreX would affect economic and social interests that are fundamental to the Colombian state.</p>\n<p>Canacol’s failure to fulfill its contract with CoreX is affecting CoreX’s subsidiary Cerro Matoso, Colombia’s only ferronickel producer, which halved its operations starting in August due to restrictions on the natural gas supply from Canacol needed to operate the plant.</p>\n<p>According to three people close to Canacol, a company that was once Colombia’s second-largest natural gas producer, the company has tried to maintain operations following its financial collapse, but those efforts have not been sufficient to fulfill its contracts with customers.</p>\n<p>Canacol has held talks with potential buyers, and about half a dozen companies are interested, the people said, but want a decision from the regulator about the existing contracts.</p>\n<p>The people, who spoke on condition of anonymity, said renegotiating the contracts with CoreX and Petromil is key to ensuring Canacol’s viability. The company has sufficient financial resources to operate until the end of January, after which it would cease operations, according to the people.</p>\n<p><i>(Reporting by Nelson Bocanegra; Writing by Anthony Esposito and Julia Symmes Cobb and Iñigo Alexander; Editing by Rod Nickel)</i></p>"
-    },
-    {
       "title": "Halifax entrepreneurs bet on AI to take the guesswork out of home renovations",
       "link": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/30/halifax-entrepreneurs-bet-on-ai-to-take-the-guesswork-out-of-home-renovations/",
       "pubDate": "Wed, 30 Dec 2026 20:34:59 -0400",
@@ -164,17 +232,6 @@
       "_src": "bnn",
       "_ogDesc": "Alberta’s government says about half of the platforms and services it took offline for security upgrades last week are back up and running.",
       "body": "<p>EDMONTON — Alberta’s government says around half of the platforms and services it took offline for security upgrades last week are back up and running.</p>\n<p>Online land titles systems have been restored as have some Court of King’s Bench services, and Technology Minister Nate Glubish’s office said Wednesday more sites should soon be available.</p>\n<p>“Systems are returning online once all security assessments are complete and stronger safeguards are in place,” Glubish’s office said.</p>\n<p>About 100 government platforms and websites were taken down for security fixes last week after the government confirmed it was the subject of a massive cyberattack.</p>\n<p>The government has said the sites and services that were taken offline weren’t necessarily involved in the attack, which the province estimates affected 350,000 residents.</p>\n<p>The data breach saw personal information like names, addresses and social insurance and health-care numbers posted online by a hacker group.</p>\n<p>Albertans directly affected by the breach are expected to be notified directly by the government in the new year, and the government has promised to provide credit monitoring and identity-theft protection.</p>\n<p>Glubish’s office said protecting Albertans’ privacy is a priority and that the security upgrades are being done proactively as cyberthreats grow around the world.</p>\n<p>“Albertans’ patience is appreciated as we complete this important work,” it said.</p>\n<p>One of the government platforms that was still offline as of Wednesday afternoon was student financial aid. The government has said it has asked post-secondary schools to waive any late fees for students impacted by the outage.</p>\n<p>The province says it’s confident student aid applications will be processed within the regular standard of 45 days.</p>\n<p><i>This report by The Canadian Press was first published Dec. 30, 2026.</i></p>\n<p><i>Jack Farrell, The Canadian Press</i></p>"
-    },
-    {
-      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-      "link": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/30/hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says/",
-      "pubDate": "Wed, 30 Dec 2026 19:23:37 -0400",
-      "description": "Google said code for its Gemini 4 AI models was stolen in a cyber intrusion by a hacker on Christmas Eve and Christmas Day.",
-      "content": "<media:description type=\"plain\"><![CDATA[A Google sign is displayed at the company's office in San Francisco, April 12, 2023. (AP Photo/Jeff Chiu)]]></media:description><media:credit role=\"author\" scheme=\"urn:ebu\">Jeff Chiu</media:credit>",
-      "thumbnail": "https://www.bnnbloomberg.ca/resizer/v2/BWTWDZG7AM6ERVAICSZT5QH5XM.jpg?auth=fab89bd7848fced244835ad15d4da9eaab688651e8b71d59f96e3812dc1514ac&amp;smart=true&amp;width=1400&amp;height=933",
-      "_src": "bnn",
-      "_ogDesc": "Google said code for its Gemini 4 AI models was stolen in a cyber intrusion by a hacker on Christmas Eve and Christmas Day.",
-      "body": "<p>Google said code for its Gemini 4 AI models was stolen in a cyber intrusion by a hacker on Christmas Eve and Christmas Day.</p>\n<p>In a blog post on Tuesday, Heather Adkins and Chris Betz, who head Google’s information security, said an attacker used a vulnerability involving an employee credential to take copies of code from the AI models while they were being tested.</p>\n<p>Google security teams blocked the hacker’s access to the testing environment, they said.</p>\n<p>Google has previously reported that Gemini, its artificial intelligence assistant, has at least 1 billion users. There is likely no immediate cause for concern for those users, according to Richard Forno, the associate director of the UMBC Cybersecurity Institute at the University of Maryland, Baltimore County. Google said in its statement that it saw no signs of unauthorized access to customer or user data.</p>\n<p>Forno said the greater concern for Google is the potential theft of its intellectual property. The post said the attacker obtained code for Gemini 4 Hydrogen and Gemini 4 Carbon -- both AI models that are publicly available. Google saw no sign of access to AI models that have not yet been released.</p>\n<p>“We are working with law enforcement to investigate the incident and identify the attacker,” the blog post said. “Countering fast-moving adversaries targeting leading AI companies requires collective defense.”</p>\n<p>It was unclear why Google did not report the intrusion earlier.</p>\n<p>Forno said the hack could allow a competitor or other third party to catch up to Google in terms of the services they’re offering. If the attackers somehow accessed the so-called model weights that are part of how Google configures Gemini’s “thinking,” they could potentially create their own Gemini clone, he said.</p>\n<p>Forno said the hack should serve as a reminder to Google, its parent company Alphabet and other AI companies that they’re enticing targets for cyberattacks.</p>\n<p>“They must be extra-vigilant and diligent in their cybersecurity preparedness and also ensure they are implementing longstanding IT best practices to help raise the bar and prevent future attacks from being successful,” Forno said.</p>\n<p>Various cyber incursions have shown that online security may be compromised by advances in quantum computing and artificial intelligence that can challenge the encryption systems protecting modern life.</p>\n<h2>Related Stories</h2>"
     },
     {
       "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked `like cows’",
@@ -230,39 +287,13 @@
       "_src": "betterdwelling"
     },
     {
-      "title": "Power bank sold in Canada recalled over fire, burn hazards",
-      "link": "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/power-bank-sold-in-canada-recalled-over-fire-burn-hazards/",
-      "pubDate": "Wed, 30 Dec 2026 10:00:00 -0400",
-      "description": "A power bank sold in Canada is being recalled over concerns it may overheat while charging, posing a potential fire and burn hazard.",
-      "content": "<media:description type=\"plain\"><![CDATA[iCAN Power Bank with LED Display recalled due to fire and burn hazards. (Health Canada)]]></media:description>",
-      "thumbnail": "https://www.bnnbloomberg.ca/resizer/v2/TG4A2UYEW5GGJHIZ432TOYFQ4Y.png?auth=63a9f9721d8f7e1123ab9e546c0212499e7ea3aba944467ea0651033a1b9d6a2&amp;smart=true&amp;width=1920&amp;height=1080",
-      "_src": "bnn",
-      "_ogDesc": "A power bank sold in Canada is being recalled over concerns it may overheat while charging, posing a potential fire and burn hazard.",
-      "body": "<p>A power bank sold in Canada is being recalled over concerns it may overheat while charging, posing a potential fire and burn hazard.</p>\n<p>Health Canada <a href=\"https://recalls-rappels.canada.ca/en/alert-recall/ican-power-bank-led-display-recalled-due-fire-and-burn-hazards\" target=\"_self\" rel=\"\" title=\"https://recalls-rappels.canada.ca/en/alert-recall/ican-power-bank-led-display-recalled-due-fire-and-burn-hazards\">issued the recall notice</a> Tuesday, advising consumers to stop using the affected device immediately.</p>\n<h2>Which power bank is affected?</h2>\n<p>The recall involves the iCAN H32-65W 2000mAH QC&amp;PD Power Bank with LED Display, model No. H32-65W, UPC PKICA00125.</p>\n<p>The device is a black, rectangular power bank which features an LED display on one side and the iCAN logo near the bottom.</p>\n<ul><li><a href=\"https://www.ctvnews.ca/about-us/faq/article/how-to-set-ctv-news-as-your-preferred-source-on-google/\" target=\"_self\" rel=\"\" title=\"https://www.ctvnews.ca/about-us/faq/article/how-to-set-ctv-news-as-your-preferred-source-on-google/\"><b>How to set CTV News as your preferred source on Google</b></a></li></ul>\n<p>According to Health Canada, the product may overheat while charging, creating a potential fire and burn hazard.</p>\n<p>A total of 712 affected units were sold in Canada between January and December 2026. The product was manufactured in China.</p>\n<p>As of Dec. 21, the company had received one report of an incident in Canada. No injuries had been reported.</p>\n<h2>What should consumers do?</h2>\n<p>Consumers are advised to “immediately stop using” the recalled power bank and contact <a href=\"https://www.canadacomputers.com/en/contactus\" target=\"_self\" rel=\"\" title=\"https://www.canadacomputers.com/en/contactus\">Canada Computers &amp; Electronics</a><b> </b>for a refund and instructions on how to safely return the it.</p>\n<p>The retailer can be reached at 647-799-2019, Monday to Friday, from 10 a.m. to 8 p.m. EST.</p>\n<p>Those who dispose the device should contact their municipality for instructions on safely transporting and disposing of lithium-ion batteries.</p>\n<p>Health Canada warned the batteries are considered hazardous waste and should not be placed in household garbage.</p>\n<p>This recall is also posted on the <a href=\"http://globalrecalls.oecd.org/\" rel=\"\">OECD Global Portal on Product Recalls website</a>. Customers can also visit this site for more information on other international consumer product recalls.</p>\n<h2>Related Stories</h2>"
-    },
-    {
       "title": "Greater Victoria real estate holds its own amid economic uncertainty",
-      "link": "https://news.google.com/articles/CBMitAFBVV95cUxOMHNXdWFxQ1cxcVBMNVo4T1VDWldSd3Yzd3JTYU9CZzNjT01Oc2ItSXoxcWd3cE1ibjY4b3k5SEFzZmRzei05WnpHUk9RYzd3YTZjQjY3a1V2Z0t2aDZvRGYwR05LeWpDczlRS2xHN1dSVjJjeV9IczQweGU1OGJtZk5vRlB4M3I3ZHNlTzNKTWs5M1d4Z09XMTZmZzJYMlpCVVE4NmJfNXFJcW5qcHlqUEtBV20?oc=5",
+      "link": "https://www.timescolonist.com/business/greater-victoria-real-estate-holds-its-own-amid-economic-uncertainty-13170149",
       "pubDate": "Wed, 30 Dec 2026 11:30:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "description": "Greater Victoria is on track to see 6,500 to 7,000 homes change hands this year, in line with the average for the last four years.",
       "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnre",
-      "_publisher": "Business in Vancouver",
-      "_pubUrl": "https://www.biv.com",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "Inside five of the most expensive homes sold in Canada in 2026",
-      "link": "https://news.google.com/articles/CBMiiAFBVV95cUxQaGVmR2NxWHBCYjBDQ1JZOE9JYlg0SXFOLUJsb0ktaDVIN0dTbU5QbFpzVWtQTzBnSGFXX1ljemtzdkxyU3NVcXotZnVCYjEwZGtkQXU0UGdWNlprQmtyb0N4QnlpZVM0NDdGb3JlN283bXoybkZwZlozd3JlZkFENkRjNWRvbUlH?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 11:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnre",
-      "_publisher": "Yahoo! Finance Canada",
-      "_pubUrl": "https://ca.finance.yahoo.com",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      "thumbnail": "https://www.vmcdn.ca/f/files/victoriatimescolonist/json/2026/12/web1_6ac4d0ba702e64a5737afb5fjpeg.jpg;w=960",
+      "_src": "timescolonist"
     },
     {
       "title": "What Canada’s real estate industry sees coming in 2027",
@@ -313,18 +344,6 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "Canadian housing a tale of two markets as renters gain while homeowners lose",
-      "link": "https://news.google.com/articles/CBMipwFBVV95cUxPZS1CUnhCUVpfUGlsVVdwQ0tFd2JZbUtoNXdhaDkzSDdSYUozYlNjdE5NaUJYZVR5ekcyc1BBaURUYWJSOXZYakdicTVuUnpTdW1WSm5aWGZEaWl5eHdjdzlyWnRId2ZzUVRFMlE0RnBlcHVTcGItTGFuTDRwZzM0MnpiQWlxQURvTC1pTGI4aElVTVBOT1J6dmpWU0N4QU9OckZ2V1VKQQ?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 20:03:58 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnre",
-      "_publisher": "Financial Post",
-      "_pubUrl": "https://financialpost.com",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
       "title": "Canadian Mortgage Arrears Have Climbed Over 26% Since Last Year",
       "link": "https://betterdwelling.com/canadian-mortgage-arrears-have-climbed-over-26-since-last-year/",
       "pubDate": "Tue, 29 Dec 2026 19:07:00 +0000",
@@ -362,6 +381,18 @@
       "_src": "gnboc",
       "_publisher": "Canadian Mortgage Trends",
       "_pubUrl": "https://www.canadianmortgagetrends.com",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Canadian housing a tale of two markets as renters gain while homeowners lose",
+      "link": "https://news.google.com/articles/CBMiigFBVV95cUxOX1hnR0JJUUY1Z0VaVngwS1Myc0h1TjhKdno5aWNyWlBzUE1fZzBETjdoQjNxajVUM1hfeXRyMTNNalZWa3NTV1piWm42MklaMXNRLUJEVXc4WU9Ud2ZVREUwSjEyNnlCM252VkZKUFFRdnJyMHN2bHduTTBycG9YS0VoSXhQb2JaSGc?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 13:13:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnre",
+      "_publisher": "Yahoo! Finance Canada",
+      "_pubUrl": "https://ca.finance.yahoo.com",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -407,6 +438,18 @@
       "_src": "betterdwelling"
     },
     {
+      "title": "Every interest rate move ‘is live,’ Macklem tells Globe and Mail - CMT News",
+      "link": "https://news.google.com/articles/CBMivgFBVV95cUxOTm9lakJ1OUxHcmJTd0JqTmIwUGc1ZzVNalhTUkI2VzZ6RHp2d25TU3FQa1VpZFVJUDBZcEVJZlJwN1FneWVKYWJaWklJcDg2SHhEdTMyaUt2VjhDZzhSNUdzRG5YMVQxZHZtQ0N6My0waU1Fb25LWWVDckpkNlIwdmJfbkZUOEJnajFubS1pU0ZHcnhOQnhuU2xHX2thY2Y3bWdkNjZQQ1EtNzd4a19ONnlTOG9COVRScUEtWG53?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 19:13:55 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnboc",
+      "_publisher": "Canadian Mortgage Trends",
+      "_pubUrl": "https://www.canadianmortgagetrends.com",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
       "title": "Full-home renovations add the most resale value, Ontario study finds",
       "link": "https://www.canadianmortgagetrends.com/2026/12/full-home-renovations-add-the-most-resale-value-ontario-study-finds/",
       "pubDate": "Mon, 28 Dec 2026 18:41:12 +0000",
@@ -442,6 +485,18 @@
       "content": "",
       "thumbnail": "https://www.vmcdn.ca/f/files/biv/yoyoe-lu-headshot.jpg;w=960",
       "_src": "timescolonist"
+    },
+    {
+      "title": "Bank of Canada’s Macklem ‘more comfortable’ with interest rates as inflation cools",
+      "link": "https://news.google.com/articles/CBMitwFBVV95cUxQQ01ZWDA4dTJfNy1xdHVIdWF2d19KcmMyMjl6QXY2OWRxUVNDZk0xVmdveHVzM3ZzVm1IUkRoYmxpUUNQN3FNeF9MbkpEaW52TVUxcTFEdzlPLVczRDBiRWw5TkFzQ0ItQjZVUGRGUGhYZUtzNUh2Qmxtb2R3elNYNU44V0o3N0FzbnRIM1lDMDVNMjd3X1VaUXdCbzl1ZkdPT1JzVWFnRnZpYmpaOUhYdE4ySWhmMUk?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 22:17:07 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnboc",
+      "_publisher": "Global News",
+      "_pubUrl": "https://globalnews.ca",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
       "title": "This Week’s Top Stories: Canadians Are Pulling Cash From Banks, Rental Vacancies Hit 90s Levels",
@@ -643,6 +698,18 @@
       "_ogDesc": "Canadian home sales fell to a three-year low in November, while several big banks raised fixed mortgage rates despite softer inflation. This week brings fresh GDP figures and a closer look at the Bank of Canada’s latest rate hike."
     },
     {
+      "title": "While rebate lowers prices, people-per-house ratio in Newmarket remains above average",
+      "link": "https://news.google.com/articles/CBMizwFBVV95cUxPRGdPVm4yb1M3d3N3SlFOX1Q2SGMya28tZUJMbVFsWDNHOUJwRmcwdG9SZEQ1dmtsMXZKSlpXNXplejJvUFlmRF9oLVRIckp3TWhpOXY5bGxqX1lrcmNXc0VkYUtaYUZPSWJIVzA0eU1tZUh6d3hFeldZY2FxOHZRSWs0UXFFNDZNOUhDQ09yc2dLc0NLUEo0TGtQemtfY1FDR1FOdmlmOFNsc1hlcnc3Vi10Q29uYlJuMFF1elRzUmhIMkpneFJmZkdfczFHNnc?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 18:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnontre",
+      "_publisher": "NewmarketToday.ca",
+      "_pubUrl": "https://www.newmarkettoday.ca",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
       "title": "What would it take for the Bank of Canada to cut rates again?",
       "link": "https://www.canadianmortgagetrends.com/2026/12/what-would-it-take-for-the-bank-of-canada-to-cut-rates-again/",
       "pubDate": "Fri, 18 Dec 2026 21:09:48 +0000",
@@ -653,18 +720,6 @@
       "_ogDesc": "Scotiabank looks at how a stock market selloff and falling oil prices could alter the Bank of Canada&#039;s interest rate outlook."
     },
     {
-      "title": "How did Cornwall’s housing become less affordable than Ottawa’s?",
-      "link": "https://news.google.com/articles/CBMiiAFBVV95cUxOc2ZDNlNFejcyWjJkQ1JFVEtiMUZkdUp1bEdUamZTR0syMWZtZVNRRkNwczQwT2xySnk0OVNyd0p1ZXptTlJXb1AybjdmS0NFaVZfR1BLbzY0Q2RwRmRQVDZMaEpJbzRGLU1CRnFPRkNDaXROMTJncFhaVllvYjZzUFM5VlM3ZTA2?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 17:10:49 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnott",
-      "_publisher": "Cornwall Standard Freeholder",
-      "_pubUrl": "https://www.standard-freeholder.com",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
       "title": "Timbercreek, Peakhill Place 4 More District REIT Properties Under Receivership",
       "link": "https://storeys.com/timbercreek-peakhill-district-reit-receivership/",
       "pubDate": "Thu, 17 Dec 2026 14:14:02 +0000",
@@ -672,6 +727,18 @@
       "content": "",
       "thumbnail": "https://storeys.com/media-library/district-reit.png?id=68935769&amp;width=980",
       "_src": "storeys"
+    },
+    {
+      "title": "How did Cornwall’s housing become less affordable than Ottawa’s?",
+      "link": "https://news.google.com/articles/CBMiiAFBVV95cUxOc2ZDNlNFejcyWjJkQ1JFVEtiMUZkdUp1bEdUamZTR0syMWZtZVNRRkNwczQwT2xySnk0OVNyd0p1ZXptTlJXb1AybjdmS0NFaVZfR1BLbzY0Q2RwRmRQVDZMaEpJbzRGLU1CRnFPRkNDaXROMTJncFhaVllvYjZzUFM5VlM3ZTA2?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnott",
+      "_publisher": "Cornwall Standard Freeholder",
+      "_pubUrl": "https://www.standard-freeholder.com",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
       "title": "PSP Investments Exits Canadian Seniors Housing With $2.55B Revera Sale To Chartwell",
@@ -692,6 +759,18 @@
       "_src": "storeys"
     },
     {
+      "title": "Housing starts rise in November, but trend stays flat",
+      "link": "https://news.google.com/articles/CBMiugFBVV95cUxPS20zOVkzLW9pQ3VmVWk4RDFtX2VjY1N5bHpfVHBhQkVGTlFFTDdhMU9SZDBMaXFxcEpRSVNlNDdUSkZ3SGFuQmFid1JvTmd5ODdZelB6SXRfeVlLdDRCOXgxeWZITkFtYnVLRTFxQzNHYWtoXzlNT1NSYldUSURTc0NhWjhQY0FvTzlucWVsNEt5ZjFsZW55VWN6aWgzblFEOU1SZHItX25tNnlTdmVsbDNBNXcyU284VkE?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 15:48:08 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnmort",
+      "_publisher": "mpamag.com",
+      "_pubUrl": "https://www.mpamag.com",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
       "title": "Canadian Home Sales Slip 4.4% In November As Rate Hikes Return",
       "link": "https://storeys.com/crea-november-2026-rate-hikes/",
       "pubDate": "Tue, 15 Dec 2026 21:42:00 +0000",
@@ -708,6 +787,18 @@
       "content": "",
       "thumbnail": "https://storeys.com/media-library/the-stories-at-south-granville-pci-developments.jpg?id=68934437&amp;width=980",
       "_src": "storeys"
+    },
+    {
+      "title": "Has Canadian housing finally hit rock bottom?",
+      "link": "https://news.google.com/articles/CBMicEFVX3lxTE1WNnRtR3ZvU2w4VUpReF91NXowSHVmMUY4YmtjSFlEVmNxZVdrTkEweDI0V1VXaklmYldXSGxXNnBDZEU5UjZpS0hDbU9uRzFhLWVXU0J3ZU1Ob2JfdzIyeG9JallyUGo5Ui1hb2x3NlA?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 15:55:16 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnontre",
+      "_publisher": "RENX",
+      "_pubUrl": "https://renx.ca",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
       "title": "Kainos Development’s Amaji 2 Condo Project In Squamish Placed Under Creditor Protection",
@@ -767,8 +858,8 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "Buyers gain leverage as Canada's housing market slips again",
-      "link": "https://news.google.com/articles/CBMiwgFBVV95cUxNRGdvMjMtZ25BN3N3QkpEeVpVWVR2eERpY0NRMUp0QkVheFFYX2tVcjhkZWEtSEtaSDZoV3VuREZ3ZUZ3djFCOVNjckZqTDl1dFVTV3JmUFY4SHB0bEkxYm5sNDZMSTlOWUQ2TjFUdXpaZjhKWTg5Sy1reWdBQUZNSVBCdXRaYlh2VVlITG9GbkVrYkNUMkE1N3lfLVlhN2swTkhiLWFaZzZhcVV6a0h3a3VUdEhIOThJc09zRnFwRHU1Zw?oc=5",
+      "title": "The factors that could make or break Canada’s housing market in 2027",
+      "link": "https://news.google.com/articles/CBMizwFBVV95cUxOQ3VVblNIN2ZRdjRYS3JIanNvYk5vMFdGU25kbkRWc0hjUldvN2FuYWhaNE5Rb2RMcm1Wc2psNHJOWkJfOW1RS0MtMXNXSlhPZzBZb3pjOFExQTFpMUp2Sk1LdDZXdElISmdtUTFuM0p2amxURUdiVG4tN25VVFRmVW5yMGVYYkZKeXdURlI2Z1NITWRkWmRNMHJ5WVhDZkF3TUJrM3M1Y2tUOVVlTkxVWFdlSkNHU0Q5WnlmNUNpczJtckM4R0dwVkwycklYS1U?oc=5",
       "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
       "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "content": "",
@@ -779,15 +870,15 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "How Canada’s housing slump could make homes even less affordable in the long run",
-      "link": "https://news.google.com/articles/CBMijgFBVV95cUxOeUtmd2VySFpKS0x0NmFDYm9TOHdtSy1NOG5xeWhOZ3AxOUtZZHBJMXVFc2IwVHhES1E3QUhCaGpGbXhDSk1vajZIMFZ2TzB3VWdTZTgtbTR3d0VqVW5COXBXU2cwdGtYOS02UXk4Mk53ekw5amw1TEhkek90djM0LXdyTU9OeFJPSUxZRjRn?oc=5",
+      "title": "Kingston housing market expected to see steady growth as sidelined buyers return in 2027",
+      "link": "https://news.google.com/articles/CBMiugFBVV95cUxNVjM5Z242Sy1HNWNGRkM3dlBXb2R1WWRZU0Nwa2NfdW1YbmlLXzBSQjBxYmpURzZWMTdjMDdjYlBfLXpuazBCNjJ0Ylgta1NiSE5UUlhyemE4U3hQWkRXdERTenRqbTdGbkZWRG4zZ2JzeTlLcFV5M2Q0OF9qMU92Y1JCbmZGcnM5SmpHUXYyRlRyQ3FuZm9iMEljWnBONTFNUFF5UnNsVWU5Z2M0NGtyNjdzMEExM2hiMWc?oc=5",
       "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
       "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "content": "",
       "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "_src": "gnontre",
-      "_publisher": "Financial Post",
-      "_pubUrl": "https://financialpost.com",
+      "_publisher": "Kingston Whig-Standard",
+      "_pubUrl": "https://www.thewhig.com",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -827,6 +918,18 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
+      "title": "List and pray: For Canadians with too much real estate, the options are limited",
+      "link": "https://news.google.com/articles/CBMigwFBVV95cUxPZkM2czhFNEpOSDdFeVpJUVZ5TkEtSl83SGl2ZjRFeWlpdXhiVTFHd3FPeFZCWEdZUkJNM0ZTSnRkSk4tRy02b3hEUzFkQTNHaHlTaW91VVpyNDJ1RHY0amZfX0Z4NER4RDNBaU13VG9YMWFZT0I5Nm14bU0zUWtqSHhoZw?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnontre",
+      "_publisher": "Yahoo! Finance Canada",
+      "_pubUrl": "https://ca.finance.yahoo.com",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
       "title": "Developers are pumping the brakes on new highrises in Metro Vancouver",
       "link": "https://news.google.com/articles/CBMixgFBVV95cUxNd2VUMHRZMC1qdC1KQnRGeTlGbUFOUExCRVZ2TlZuVlJqUnhNYlR3Ql9nNkZFWFJVc0dsNHJ6Y2tQaXNJcVE3UWJCeC1LVnhDXzdXSjk3OGlwRkJvS0dLWjhGeENUQTVwMU5GY2pSM0t6Rl81aVR2QVJCRk5TMjAyOGU4Ykw1TUVBa1dWRDBUWk42YVpubHIwb1RDckZ2UW1XTnViYzFWc09XaExiQXhpMUVxU1BjcVBUUVFVSEZNcDc0U2p3Z1E?oc=5",
       "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
@@ -836,6 +939,18 @@
       "_src": "gnnewcon",
       "_publisher": "CBC",
       "_pubUrl": "https://www.cbc.ca",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Canada’s housing market may hit ‘turning point’ in 2027, Royal LePage says",
+      "link": "https://news.google.com/articles/CBMijgFBVV95cUxNTnJXYkZmOFFtekJyMlpIc1p6ajVZUlNKazdiQmRkZDd3TzZYTTJZRHBjYXdQblpEV1EwR3lCdXlveHNJa1RoZ0dNWmduSERsSVNGeU1TUWlmTWRKS0dQQzJjSjRwZHRSVFVMRGg0QS0tdmJmNWFMaktVQ3prUmtVLWhaNzI3Ykp0OWg5Z1Jn?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnre",
+      "_publisher": "Global News",
+      "_pubUrl": "https://globalnews.ca",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -875,15 +990,15 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "Bank of Canada, U.S. Federal Reserve raise benchmark interest rates by quarter point",
-      "link": "https://news.google.com/articles/CBMisAFBVV95cUxNeUJwaHgyS3NWbE1VSDR2V2dtb0dSV0NRUXFYSXhKMGVJOG9zNlJNNmxaUkY4RWdfWVZCZjE0X3RSOHp0UXoyVS11ZnJkWW1wMWc2aklzQ0l0N2stS3puWG5QVFIwclliQXQ4SHp0bGdrR1FtU25pQ2QwSDcyQVZhcjlRdTRxTmxJZmozSTVibE5ma0V6M2FqRWZSR1BLc1c4VHg5bFNFQkRkemVWRl9SNA?oc=5",
+      "title": "Bank Of Canada Increases Interest Rate Dec. 9, 2026",
+      "link": "https://news.google.com/articles/CBMijAFBVV95cUxPQ3RhYzZnTWdkby1pVmY2WVBMS2ZGWm9NM3IwTFp2aDVZMktQckVsd0VKOXFtTVVZeS1zUUxIT0l5MmhOVHQ5eWhJSGh0aEpNeXFadUEyUUhWYVVhWFQ2RWtrUmx6aGxDdWdOY2xqcXdib2NXdmQ3bFVsZi1SM1B1a01Zeml5UWd2SFd0dg?oc=5",
       "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
       "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "content": "",
       "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnboc",
-      "_publisher": "The Globe and Mail",
-      "_pubUrl": "https://www.theglobeandmail.com",
+      "_src": "gnott",
+      "_publisher": "Hamre Real Estate Team",
+      "_pubUrl": "https://www.weknowottawa.com",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -899,27 +1014,15 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "Monetary Policy Decision Press Conference Opening Statement",
-      "link": "https://news.google.com/articles/CBMic0FVX3lxTE04djJRSFZBaWllM1lfX0VUcFVkQ1E2elBZQzdZYl9lT0ZSNnJUM0h2NFNhSUlpZUdPdmhFdlZNQWdXb1g0OWlTcDh1eXQzSFZWTEFmaURXMGhLNjB5RXZKbmpla3JVLUYtekFiT1QtR0gtZDQ?oc=5",
+      "title": "Bank of Canada, U.S. Federal Reserve raise benchmark interest rates by quarter point",
+      "link": "https://news.google.com/articles/CBMisAFBVV95cUxNeUJwaHgyS3NWbE1VSDR2V2dtb0dSV0NRUXFYSXhKMGVJOG9zNlJNNmxaUkY4RWdfWVZCZjE0X3RSOHp0UXoyVS11ZnJkWW1wMWc2aklzQ0l0N2stS3puWG5QVFIwclliQXQ4SHp0bGdrR1FtU25pQ2QwSDcyQVZhcjlRdTRxTmxJZmozSTVibE5ma0V6M2FqRWZSR1BLc1c4VHg5bFNFQkRkemVWRl9SNA?oc=5",
       "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
       "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "content": "",
       "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "_src": "gnboc",
-      "_publisher": "Bank of Canada",
-      "_pubUrl": "https://www.bankofcanada.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
-      "link": "https://news.google.com/articles/CBMihgFBVV95cUxQdDFrWmZ1M3VfS29lM3hwZHo3SHNELXhLc1o3M0JvVGd6LWFybzNudml5bnlsV09Jem4xdll0UXAxclpXV2xvdVJaUF83LTNSVDZMZE1LMjNldDlQUTlzLU1Td2NyWUExT0NtS0NONHpRNWozS0p4aXAtNXF3SU90QXphTzg5QQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnboc",
-      "_publisher": "Yahoo! Finance Canada",
-      "_pubUrl": "https://ca.finance.yahoo.com",
+      "_publisher": "The Globe and Mail",
+      "_pubUrl": "https://www.theglobeandmail.com",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -935,18 +1038,6 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "Canada’s housing market may hit ‘turning point’ in 2027, Royal LePage says",
-      "link": "https://news.google.com/articles/CBMijgFBVV95cUxNTnJXYkZmOFFtekJyMlpIc1p6ajVZUlNKazdiQmRkZDd3TzZYTTJZRHBjYXdQblpEV1EwR3lCdXlveHNJa1RoZ0dNWmduSERsSVNGeU1TUWlmTWRKS0dQQzJjSjRwZHRSVFVMRGg0QS0tdmJmNWFMaktVQ3prUmtVLWhaNzI3Ykp0OWg5Z1Jn?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnontre",
-      "_publisher": "Global News",
-      "_pubUrl": "https://globalnews.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
       "title": "Canada’s housing markets slip further as buyers dither",
       "link": "https://news.google.com/articles/CBMi4gFBVV95cUxQT1k2enNuMV84Rm1IZGNJZHlycUphSXFWUUppLUt2cDVXT1dwZ2FzVlJkYjh0UmU5QW9WZXd1QVlQOWhndVhPUm5IZjlYZm1PdEhXZjJrWUw0cWNsc1NvUnBRVXowUVF4TnFGR3FpdkpjZHBwa3dWcTZaem51SnNXRmJfRUhYWjlGc0FnR05tVFdwSjdaWWVqU1ctZklnX3cxQUVGeVF0dnVQMFdSTFFhSlpZdmdkd3hhWllFRWphX00tRHQ3LURuN3hHbkhOVDNMekxLQmRHTGRscV9mZUQzNWhn?oc=5",
       "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
@@ -956,6 +1047,18 @@
       "_src": "gnre",
       "_publisher": "RBC",
       "_pubUrl": "https://www.rbc.com",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "As Bank of Canada considers rate hike this week data show the already dismal state of condo sales across Brampton, GTA",
+      "link": "https://news.google.com/articles/CBMi8AFBVV95cUxOZVBNRVBjdFR5Y0FSeGtxVUJqNVhOVW5RM2FkMVRSMDVFZ3ltdnBGOFpGa0RnbVJkYU5DYm1BU3ZWV1RPQ3liTUxMMTZ1UHc4U3NpbHRPOThmSE16ZmJXVUFjUFVYaW91X29PejJ6T05sRGctVTdMT09KakI5Q0F4R2JPa0VGU0wwTG9LQmZqTW9SX2RaOGQ3NWgwS2dEeGw2ZkxkMkg2Ujg1aUF0ODB4bWh4YmVBSGNsTmZTYlV5dUs4OTJlc044WGdRVlNENFlhdTBGMWczSE5nUnRNRV9PTnR2eTFhVTMzTlFYSVlNdHE?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 08:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnontre",
+      "_publisher": "The Pointer",
+      "_pubUrl": "https://thepointer.com",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -983,15 +1086,27 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "Housing Affordability: The Bumpy Road to Recovery Hits a Hurdle",
-      "link": "https://news.google.com/articles/CBMiXkFVX3lxTE94VFIxUk9wYU1sQlVpdzBCTlV0TkxBa2dVaS1rVE1NRVNMRGNQX2VYRHhRQXlMMC15X240OEFxR2lfcElGUk9pUG5aQWRwa3VVZEJzQ01OWHA1Z1dvUVE?oc=5",
+      "title": "The big banks have implored Ottawa to resuscitate the condo market",
+      "link": "https://news.google.com/articles/CBMikAFBVV95cUxOSmlhTmRSOTJ1dmdxeFpYWjNYSk4xaDNvMVR5dnVpc3NBeFBjd1R4VDVIOHNwaUstdkQtMERXWG5vR1kwb3BITEdGV19tVzk0MGZqU1ZLN3VWclh0M1cydlNERmRyaFRFQm9QX2hvN3dNMnVpVmlxZzlQdXJPZDkyMERTMVZaQ1gxYjhxa18zNDU?oc=5",
       "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
       "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "content": "",
       "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnontre",
-      "_publisher": "TD Economics",
-      "_pubUrl": "https://economics.td.com",
+      "_src": "gnott",
+      "_publisher": "Toronto Life",
+      "_pubUrl": "https://torontolife.com",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Purpose-built rental sustains supply as condominium construction slows",
+      "link": "https://news.google.com/articles/CBMipAJBVV95cUxOdnVsVE5vbWdyUFpEdlZlSE5kMmtnSHA5Yy1VZVoyQmlQZWVrb2ZXMFVOSXpYMzVWc2VDanRqNDB5bTJ5OXlLcGN0Um51UW9DOXJSM25ocnVvREV3YklLTW5xQnpKbFMta3E4X211UGlkc2JmZnRpXzBaNUN0Tm1nQlo5NFljVnJEd2xheXJLMlpUVkRVWldBTllaUFhsLWhTWldTSlNyS0hXSlI4U1BJM1k1VEdUYlQ2MEw3RnNuU2dsSkJqSVAzd0NkLVpHU1g1S3pzSXJ6V0U3VExOMTFZT1VsZElFQk4zQ1paRkJranQ1cXNuVTVBTDljMndqWDVDSEQxdVROWmpENjBHUllQWm1GVzJRSUZLNEZ6WWloVE80bGZ3?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnnewcon",
+      "_publisher": "CMHC",
+      "_pubUrl": "https://www.cmhc-schl.gc.ca",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -1016,18 +1131,6 @@
       "_src": "gnottdev",
       "_publisher": "Ontario Construction News",
       "_pubUrl": "https://ontarioconstructionnews.com",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "Canada housing market slowdown to continue, says TD economist",
-      "link": "https://news.google.com/articles/CBMiuAFBVV95cUxOdWhZdXY5UlhLejhVU0UwME02c2U1WTc2aFVMLVNPeWtSdGQxRThwRnZHLXEwaS1DMnByOUgzazV5R2x4QWVfYmR0TzFFMFR0YmlKV1owTUp4MVo0RFJxaFFOaEZoa3dQQXhpWDE2U2dkOXdjSFhRVkhheVp0VkVscmhUWFNaZkNEeGV3c2hWUlZNLVBual9DZTgtVjZfRm56VEFWQ3hlV1VWZnNLbkNsT0tFYURTUWE3?oc=5",
-      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnontre",
-      "_publisher": "mpamag.com",
-      "_pubUrl": "https://www.mpamag.com",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -1088,6 +1191,18 @@
       "_src": "gnimmig",
       "_publisher": "mpamag.com",
       "_pubUrl": "https://www.mpamag.com",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Immigration doesn’t have to mean a housing crisis",
+      "link": "https://news.google.com/articles/CBMixAFBVV95cUxONUkydy1JaXpoVVNtY2NjdTgwUjRkMFVjb00zSU84UVc3cUFRYWs1bW1wQ0hHeHQ1enRPZUR3aGE2R1Z1SFhFcmdDZVAtR1lKSHhScHVoRURIOGJuZHJjelRDQ1NoNmowWW1ZOVg0aXphN2FxZUFMTGNNNWJGS2JRRlpXSFY4bWJGNGNmdUc0bkl5U3p4MkJDTktCeDYtU0RraWR2STk2OFJTNGRZNlplaUR0RjVOYVFrV25pOUgtSWVLd2du?oc=5",
+      "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnimmig",
+      "_publisher": "The Globe and Mail",
+      "_pubUrl": "https://www.theglobeandmail.com",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -1163,6 +1278,18 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
+      "title": "Ottawa’s Housing Future",
+      "link": "https://news.google.com/articles/CBMiT0FVX3lxTE9NY1BOVHVKRW90OEU3cmNvZEJXVy1SQmhIdk1mTXhzeWFhTFprT1pMbElHSVhOMWUycjYydXRlend5c1hnUHRGTS1VQkdfaWs?oc=5",
+      "pubDate": "Sun, 01 Nov 2026 07:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnott",
+      "_publisher": "Ottawa Business Journal",
+      "_pubUrl": "https://obj.ca",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
       "title": "Japan Residential Real Estate Market Analysis 2026",
       "link": "https://news.google.com/articles/CBMibEFVX3lxTFA4M3BlSkdQY1NRUU9YM0JtNy1TV1E3Snk2QWdIQ04zNW1TRkphaUdEZkVIb21fbWs3ZGlDakQ2ZTFoVWZXQ25lbnhVNjUtZ2RrS2VrWHJSTFI5bG02TS1NdERKQ2dYS09rZGJZSA?oc=5",
       "pubDate": "Sun, 01 Nov 2026 07:00:00 GMT",
@@ -1172,30 +1299,6 @@
       "_src": "gnnewcon",
       "_publisher": "Global Property Guide",
       "_pubUrl": "https://www.globalpropertyguide.com",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "Toronto housing market faces fresh uncertainty after Bank of Canada rate hike, real estate experts say",
-      "link": "https://news.google.com/articles/CBMixAFBVV95cUxQRnJ3NnVnVXhBd1Z4LXhSN1MycEFCMXdoQ1hUX2dUVFh3OWI5ZkZFTllRalV3ajlNcld4NkJUbTZlcUNFYzRMWkdaaXN3M3VGUHB1Z2hJWlpGRFJYMmg1UlVnY0xCbXJNZm9rY0xPMGZqMVNpanZMVC11RkxIczJRN0VvOXlBN25ZSlJDYzhYa2lHWUR3RkdGMFF2dEo2eGFUQ216MjIzTG9yQzhiZFhzZjN0TEJTZU44bUhGZnRqVm1KazRC?oc=5",
-      "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnontre",
-      "_publisher": "CBC",
-      "_pubUrl": "https://www.cbc.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "CMHC sees Ontario mortgage arrears worsening well into 2027",
-      "link": "https://news.google.com/articles/CBMiwwFBVV95cUxOMkl3Q3hXazdTdHJyQ25aRGJRRE0tdXoyVE1SUGRaZlNCYXl1TXA3azdHSG45ZUZkb2lWd1U1RkJ4MWVTQTJud3RkaEI2V2VwamJGOFdDVUpDelVFYXZIdUpWWGVMUWdQTHo3QVBObGNIMFBoZWw5QUpaY0QxcWtPVDMzSkQwOEM2bUthZGc0SDVwVVRuR1lqeEJZaUVoTGZtanhLUjl1YTM2UHZTOHZ3dzItUFhtcFFON3R3MkU3ZGRWamc?oc=5",
-      "pubDate": "Tue, 27 Oct 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnmort",
-      "_publisher": "mpamag.com",
-      "_pubUrl": "https://www.mpamag.com",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -1232,18 +1335,6 @@
       "_src": "gnontre",
       "_publisher": "Radio-Canada",
       "_pubUrl": "https://ici.radio-canada.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "Ontario housing market set for modest rebound in 2027: Desjardins report",
-      "link": "https://news.google.com/articles/CBMiuwFBVV95cUxPVWw0UENZQy12OFR3aG5qQUZ1WnZqYTJFSmlBQXBjdF9ETEJvMU9wSnJJc1lEa2s4MWd4VGpSLXk4R3BkUTlZckgzeGE0YWRBRzROMnJBUFhoV3M2eG9xNEd5UHpxdW5kMjlxbGRaN1A0RXBKMVdWekh5MFQ2cnhuU3JoX0tld1ZsZVZUbVhsT1EzdVI4NlgtMXZmWGJvRVBrbGVzUVRWalE0cWZXaF9YMnVOODZGVFhqcVVV?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnontre",
-      "_publisher": "Canadian Mortgage Trends",
-      "_pubUrl": "https://www.canadianmortgagetrends.com",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -1391,6 +1482,18 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
+      "title": "The Price of Shelter: How Canada’s Housing Crisis Fuels Disinformation – NAOC",
+      "link": "https://news.google.com/articles/CBMinAFBVV95cUxOSk81WVQ5Ul91X0pLRzMtYzFWT3lEdVVmU2NYZi1oOGd0NjV3WXNJelhRRVJxQjFsRUgwMGpUZlYtempjNWpVb3g3ZlhGUTVkMmQ1WkdndmFWcUpHbHZTWjgyNV95aE03V1l6RDU2d18tZThQeUczUkZ2aExSbDRwVkY4V1ZoVVpFeWdCRXhRcUZKWnMydVRmNzZlcHQ?oc=5",
+      "pubDate": "Thu, 10 Sep 2026 07:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnimmig",
+      "_publisher": "NATO Association",
+      "_pubUrl": "https://natoassociation.ca",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
       "title": "City of Ottawa committee approves Kanata water park and Hintonburg high-rise developments",
       "link": "https://news.google.com/articles/CBMiwwFBVV95cUxOZVdLQUVraWs5c0hwQVhmVVFWUVVMckRELVVSV01NbXliMXVOWEtYUVNnRmhyMzVwZ0ZpM2U4dWVjek1STjhGRWhEd3pVdFdYLW1yR3hySXFYR2t2MzhDNFAxZy1WaXdsSHlWUzNYZy1uV0Q1alU4STMtLTcwU3NHVGpLcDY5ODJuX1lfWWhmR25mRExLdGJJM1ZhYURPMHBxUWZFZm12TDZJMlduQng1a3VrdjRWOWJCWUc2VndaUHY5RWc?oc=5",
       "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
@@ -1400,18 +1503,6 @@
       "_src": "gnottdev",
       "_publisher": "Ontario Construction News",
       "_pubUrl": "https://ontarioconstructionnews.com",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "A Noticeable Dip in GTA Home Sales and Listings, Pointing to Renewed Price Growth",
-      "link": "https://news.google.com/articles/CBMinwFBVV95cUxQTU14eEhqM1U4Zl83TG00em1mSl9UNGtKM2dIUlJHYzI1MnVJRjlHMkdxMy1GTXBKcWtDMklKNWpLLUltT1pVSzBPOTl5M0JMN2RIQTV5cC1UcVhhUnZTVDNHVWg4UkJkQlUxXzVkOWZnb2E4dFo4emtMSDFYWG0yZURXTjc1MWE2SGlZeV9yMTlVWkJmSFRVN216TlFVUnM?oc=5",
-      "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnontre",
-      "_publisher": "TRREB",
-      "_pubUrl": "https://trreb.ca",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -1523,30 +1614,6 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "Slowdown in housing construction deepens as builders pull back",
-      "link": "https://news.google.com/articles/CBMimwFBVV95cUxPYm9JZnF4YlhjeFdsbk5VSHI4T1hDSG8xSnRreGZVNWRucHJYQUM2UmlJbnAwUXdCNTlRTGxfT0duWFY3Sk1KTGpuQ2F1VkxSeG43SDV5ZHlZN2NqOUhTSFkzM09Oem1HQzFWMEQzY3BYdkEzbWM3UGVONUhIME85b1hTT1FZOThCM3JOc2l3bGRJbkhES1F3T3Zzaw?oc=5",
-      "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnnewcon",
-      "_publisher": "Yahoo! Finance Canada",
-      "_pubUrl": "https://ca.finance.yahoo.com",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "CREA Revises Resale Housing Market Forecast",
-      "link": "https://news.google.com/articles/CBMizgFBVV95cUxQZjZYZzUtVjFHc2JDZ0NQN3ZwSjRqYTBWcEFvYk9IRUdlVVNydEl2c0NRaFgxQlpWaU9ILUgwbVhuNGJFLVl2dG9ZVXZFVzRhTWdKYkNQVVppUXZYM2R0N3psUHhVbmVmOUx5Tzg2NG0wLWJjYXBvamxHTHJYWFBKLWt1dnlrdnNJWVVPZ25HalhNQ3RkdGkwSWFSeG1VOUtmaEJ2QWVIY3BMYVJkX3ZxLXdzVE1aSllnZU9kNEJzSllCU1gxUXFDME1FdDJCQQ?oc=5",
-      "pubDate": "Wed, 15 Jul 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnott",
-      "_publisher": "crea.ca",
-      "_pubUrl": "https://www.crea.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
       "title": "Ottawa committee approves 12-storey affordable housing development in Little Italy",
       "link": "https://news.google.com/articles/CBMiugFBVV95cUxPdkwyODBwRXRzQnk3alNWQk5ZOEtRcWhLSUtNV0lFN0t6VzVDOFUxb3hFck43WUdfT0xCOVQ2MEd4bWFyRWFYWGlaWW5qazlHQUFVZnZheUpSMmZDa3NBeXVjZUpBdEN6cUtJU3I3RS1pcHJHYXM5VjJvWXd1cWxpS2lzSkNpbmd1WTVNcmMzUVhpbjVlSE9UX2p3UzZnbnZQdjFVWEtIUkN5VkNnazVEN2xvQ194am1rQlE?oc=5",
       "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
@@ -1595,42 +1662,6 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "May home sales down in Ottawa, but CREA says momentum building",
-      "link": "https://news.google.com/articles/CBMiWEFVX3lxTE5jYjVEVE1tM05Ta0dYb1dZa240dWh2N1htc0I1RUFRU2RUQkRlY0lsTXJEaHZRS18tTE40ZEpWakxmUVhLalRpcDNLbjFuMGtmQmZEVTdqX2g?oc=5",
-      "pubDate": "Tue, 16 Jun 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnott",
-      "_publisher": "Ottawa Business Journal",
-      "_pubUrl": "https://obj.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "The homeownership trajectories of recent immigrants",
-      "link": "https://news.google.com/articles/CBMiggFBVV95cUxNXzMxYXBGUmpMZzlsMlIzSml1eGlERTZyNk5XZ3JhdWhFNGdGUmdiVG5QTldTa1R6dmUtV0pLc0pkMDRpMW1uOXJzT1dDYnFKeExsQ0Rqc3BNV1M2WGNUcVM5OXIzTDViaXpYQzdJN2ppTzBWclh6R2laX3VWZTBRN0VR?oc=5",
-      "pubDate": "Tue, 16 Jun 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnimmig",
-      "_publisher": "Statistique Canada",
-      "_pubUrl": "https://www150.statcan.gc.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "Ottawa Real Estate Market Update: May 2026 — What Buyers &amp; Sellers Need to Know",
-      "link": "https://news.google.com/articles/CBMirgFBVV95cUxNU1JWSUYtYlZ3TVpYd3RvOGRpUVZQQjN5S2NIakNadmwyT0NNR2gwRXQzbnJLZEpsNUpXbkRWMU1TOGFaa01NQms3N21yNVRLck9zZkJLRkJyTXJGeFdnUXFNWGZlclVPLTU3bWgxVmRsRnNXaW1QQnlLOFFJTHJFTGlSN0pSSWxRU1l5OVlDa2FyNG5CX2oteXhPZDlFV1FtTVlOTkpZLUZRSHZBZUE?oc=5",
-      "pubDate": "Sat, 06 Jun 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnott",
-      "_publisher": "weknowottawa.com",
-      "_pubUrl": "https://www.weknowottawa.com",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
       "title": "6250 Hazeldean Road: Minor Zoning By-law Amendment and Site Plan",
       "link": "https://news.google.com/articles/CBMiuAFBVV95cUxQWkVnYmpoMUdHdnRlVDNXYzI1YkNLU1RMUy1RNDJWenZyeTdnY1NrYXo1WjhnamVSVnFxdlRIZEFVX19DMGdMRU1oWDQxczNQbEl4OG1XQjVMeElDWjdtcXNwTDY5RV9WLU1TemRCb1lsVzNkMVRzMVF1YlJEV3hPRFBNZ21DdDdpMGp1X3liaUhzcEN2T3UyelhHTEpDc0VGWmxrdW5BMEVRcW96dTFUNXg1LTFDMERw?oc=5",
       "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
@@ -1640,18 +1671,6 @@
       "_src": "gnottdev",
       "_publisher": "Glen Gower",
       "_pubUrl": "https://glengower.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "RBC report says modular construction key to easing Canada’s housing crisis",
-      "link": "https://news.google.com/articles/CBMirgFBVV95cUxQUmJiSjI4YV9fZm1uTzlNdEFJSmpLY1pRWi1pc2lLMnhMVEpESDBvalpBTXpOd0dzTERvM21FZFE1LWI3ckdGdVBhUFRTT2xLdnhLNjUtVnRYV2ZKT2IwaEUwYnFmTW9nUl9XSy1hZUQ2TkdSRElWN09zMDBnM0N0eFlraVJMRUEyYlExdzFBNzlUQnlsS3JzTFVmak1Dcm9pVm1JTnRkVXNONFMtOWc?oc=5",
-      "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnpolicy",
-      "_publisher": "Ontario Construction News",
-      "_pubUrl": "https://ontarioconstructionnews.com",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -1676,30 +1695,6 @@
       "_src": "gnottlrt",
       "_publisher": "ontario.ca",
       "_pubUrl": "https://news.ontario.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "A Framework for Projecting Housing Use Associated with Immigrants and Non-Permanent Residents",
-      "link": "https://news.google.com/articles/CBMid0FVX3lxTE00Z1Mtalh1RXJFS0xxN0pFbm5COHEwUW1ob0EzaHBSZTlWc25BQkpyRHNENDVoU3dzYjVydTVpQVJYemZMNHVrYjNOWlBZTW1HUXdSWmJ4ZkxIV19wM3BHTE96Q0VHRUFqeTJMbXVOek1sWkFrcXFn?oc=5",
-      "pubDate": "Fri, 24 Apr 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnimmig",
-      "_publisher": "Statistique Canada",
-      "_pubUrl": "https://www150.statcan.gc.ca",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
-      "title": "No new condo projects launch in Q1 as Toronto market hits a wall",
-      "link": "https://news.google.com/articles/CBMimwFBVV95cUxOOC1UTHN3eE5OWGY0c0hWeklmc0M4V3FUY1dOX0FoRE92TEtwTWpCUXlpVHhJcmExX2NyRXEtMGFKSWNtN1kyV3BsdEdhWFhNUmVmYnFEcWFVRGEwbkRlZGZJdHkyRlZXcXlVVG9LTUFxaW54VHlYRjN6THJSVThEMTlHaS1GOTZMYk5TdzN2cWlTQjA4Rlk0U2xWVQ?oc=5",
-      "pubDate": "Mon, 20 Apr 2026 07:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnnewcon",
-      "_publisher": "Real Estate Magazine Canada",
-      "_pubUrl": "https://realestatemagazine.ca",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
@@ -1739,18 +1734,6 @@
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
-      "title": "Logement préfabriqué : le pari réglementaire de Maisons Canada",
-      "link": "https://news.google.com/articles/CBMid0FVX3lxTE5PVDBfbXNFekc2U3VqeHEwSEFMdnFKbncwVkRYSlpyNFFwREptaGdoWTdHWkhiaUVMSFhHaGtXbFZLU2ctNUd0VU1SM0o0SzFVa2lCOWk3WVlaZGZBTmk2Mk1BSEtKa0FEY25NTHQ4eGk1QmNMcjlJ?oc=5",
-      "pubDate": "Thu, 05 Feb 2026 08:00:00 GMT",
-      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "content": "",
-      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "_src": "gnpolicy",
-      "_publisher": "Policy Options",
-      "_pubUrl": "https://policyoptions.irpp.org",
-      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-    },
-    {
       "title": "Ottawa's zoning overhaul faces final vote Wednesday: here's what's at stake",
       "link": "https://news.google.com/articles/CBMivwFBVV95cUxOQXZSRTZKMnA5c2JXQ0hCZ3ViRlpwbjZXQlVjVC1NS3lWT0lGZG5pcWdIQ1IyVUJ3cWtwYU9mYnlod2NPM2l4UU91NVNmUFA3ZWp6NHE3cHplU2ZkUkEtOWI2d2UtRzdEdkE5WXRKbmtNUU1CZVFyZ0x1cHdYWGRob2syYkVZUExsMGpsTEpHZ2ZEUDh0T253OEt6NElnMlk1djhsMUtCTmJ6WWEzSW42LTdCR0xrbWlabm9WUUp3VQ?oc=5",
       "pubDate": "Tue, 27 Jan 2026 08:00:00 GMT",
@@ -1760,6 +1743,42 @@
       "_src": "gnottdev",
       "_publisher": "CBC",
       "_pubUrl": "https://www.cbc.ca",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "BANC - Out of Reach: Unlocking Canada’s housing affordability crisis",
+      "link": "https://news.google.com/articles/CBMi0gFBVV95cUxOZVFiOUdKOWg5MnZ6NUpUNHl1SkhjZzItWWw2UHhWbUptQ2lpMHlmYUR2UkhSWWk5OXQ0cnBKd1RwSWFScUo2MU4weWhUTHZGdkJ0WUJYaXZzT1U3X01memxkY2otLXdrbkV0TTdndDlvZjNXVlNnanAwVWVYRkxGVW14TjRqbGlTMlhIS213QzBCS2FkVTRkaTEtUkQteFdjc0F0UW95YUNKR2xlb1EzMXQ0ZkdBLS1XNksycDlIZGUwVUloSVBjNnNZdG9jRmlhTWc?oc=5",
+      "pubDate": "Tue, 20 Jan 2026 08:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnpolicy",
+      "_publisher": "SenCanada.ca",
+      "_pubUrl": "https://sencanada.ca",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Prime Minister Carney launches Build Canada Homes to supercharge homebuilding across the country",
+      "link": "https://news.google.com/articles/CBMipgFBVV95cUxPOFZCZGdPU21jcEU3SVNsQ2pxLVBwUnJBeElUajlXRVlPbTl6Rm80d2tWSUtRRnpodmJHdHhURW84ajFUWURqNGtGSThQSXNpSzc0QkluX0NvVVFGVUtOYzh6S2R2NXRvRnUwU1BzZ3Z3RWI3UlVHVzM0LUJaY05BM0xhV2tzeE4zVnViQTR2S3JZOF9XSTdsM0pSaktlODZlZjZlTVpR?oc=5",
+      "pubDate": "Sun, 14 Sep 2025 07:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnnewcon",
+      "_publisher": "Prime Minister of Canada",
+      "_pubUrl": "https://www.pm.gc.ca",
+      "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Policy reform could be a key contributor to easing Canada’s housing and affordability crisis",
+      "link": "https://news.google.com/articles/CBMi3wFBVV95cUxOckRYeEpTUFJ6QmNuaDdwQl9DZm0xVzBSTG5CWTA4QzF5US1CTmNWbUw1MWpqVGpvQng5SUJCZ2NYakR4MnZzcUZQOENvRnpqU1lGUW9XbjM4X0JVUEg5czRPQjlFdHlWTTd4WlY5aW1ncllVUWtjeWZXRERHMFpkazJjQTBEajY3c3o0SnMwMkVjcE5meUs2NG41R0E1ZDlhVm9ZRHpuM1hEc1JaQXpBU0tGeVBZNUJOSFZLbGEyMXdKalEyWkpnMEtGdkRSbExyY0VkNzVhaWY2ZDlUbzBJ?oc=5",
+      "pubDate": "Thu, 07 Aug 2025 07:00:00 GMT",
+      "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "content": "",
+      "thumbnail": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "_src": "gnpolicy",
+      "_publisher": "Concordia University",
+      "_pubUrl": "https://www.concordia.ca",
       "_ogDesc": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
     },
     {
